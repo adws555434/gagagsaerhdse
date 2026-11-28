@@ -596,7 +596,10 @@
         "tail": 1.4876988529977098e-14,
         "proposals": 113411785
       },
-      "actual": null
+      "actual": [
+        3,
+        1
+      ]
     },
     {
       "id": "2026-11-28|gaziantep|amedspor",
@@ -785,11 +788,105 @@
         "proposals": 116107828
       },
       "actual": null
+    },
+    {
+      "id": "2026-11-30|goztepe|trabzonspor",
+      "home": "Göztepe",
+      "away": "Trabzonspor",
+      "kickoff": 1796054400000,
+      "savedAt": 1795898154247,
+      "version": "2026.11-super-lig-events-v1",
+      "dataSha256": "8b6a9f694939ea77406ad0c5fb2e170ea25766c2b34ecd0f63276a227c52591c",
+      "market": false,
+      "result": {
+        "n": 100000000,
+        "outcomes": [
+          32736857,
+          29415702,
+          37847441
+        ],
+        "winner": 2,
+        "pick": {
+          "home": 1,
+          "away": 2,
+          "count": 8967451
+        },
+        "top": [
+          {
+            "home": 1,
+            "away": 1,
+            "count": 13839476
+          },
+          {
+            "home": 1,
+            "away": 2,
+            "count": 8967451
+          },
+          {
+            "home": 2,
+            "away": 1,
+            "count": 8212995
+          }
+        ],
+        "overflow": 0,
+        "maxScore": 0.00005774050548701393,
+        "maxOutcome": 0.00011339902886620123,
+        "tail": 1.7319479184152442e-14,
+        "proposals": 115651387
+      },
+      "actual": null
+    },
+    {
+      "id": "2026-11-30|besiktas|galatasaray",
+      "home": "Besiktas",
+      "away": "Galatasaray",
+      "kickoff": 1796061600000,
+      "savedAt": 1795898166858,
+      "version": "2026.11-super-lig-events-v1",
+      "dataSha256": "897cb5e79c14c0d6789cd7f980de5d7f04589d1eff5ac6ae5aa89be3a5e1195b",
+      "market": false,
+      "result": {
+        "n": 100000000,
+        "outcomes": [
+          32641029,
+          28150220,
+          39208751
+        ],
+        "winner": 2,
+        "pick": {
+          "home": 1,
+          "away": 2,
+          "count": 9101686
+        },
+        "top": [
+          {
+            "home": 1,
+            "away": 1,
+            "count": 12814871
+          },
+          {
+            "home": 1,
+            "away": 2,
+            "count": 9101686
+          },
+          {
+            "home": 2,
+            "away": 1,
+            "count": 8165519
+          }
+        ],
+        "overflow": 0,
+        "maxScore": 0.00008382371190285287,
+        "maxOutcome": 0.00011619079012398226,
+        "tail": 1.942890293094024e-14,
+        "proposals": 118460326
+      },
+      "actual": null
     }
   ],
   "score": {
-    "n": 11,
-    "winner": 8,
+    "n": 12,
+    "winner": 9,
     "score": 2,
     "globalScore": 0,
     "top3": 5
