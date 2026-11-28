@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-28T14:25:41.580Z",
+  "checked": "2026-11-28T20:25:39.186Z",
   "source": "open-matchday / Mart Jürisoo / UEFA",
   "coverage": 7,
   "feeds": [
@@ -17452,6 +17452,756 @@
             "1–0",
             "1–1",
             "0–0"
+          ]
+        }
+      }
+    },
+    {
+      "id": "TUR_1_super-lig|2026-11-30|goztepe|trabzonspor",
+      "scope": "TUR_1_super-lig",
+      "league": "Süper Lig",
+      "date": "2026-11-30",
+      "home": "Göztepe",
+      "away": "Trabzonspor",
+      "savedAt": 1795897539186,
+      "kickoff": 1796054400000,
+      "model": "Poisson + Elo · dengeli rakip gücü · 2026.11-club-balance",
+      "probabilities": [
+        0.273355946546644,
+        0.23014938742057198,
+        0.4964946660327842
+      ],
+      "scores": [
+        "1–1",
+        "1–2",
+        "0–1"
+      ],
+      "rates": [
+        1.289516617737247,
+        1.8096384193176047
+      ],
+      "candidates": [
+        {
+          "probabilities": [
+            0.273355946546644,
+            0.23014938742057198,
+            0.4964946660327842
+          ],
+          "scores": [
+            "1–1",
+            "1–2",
+            "0–1"
+          ]
+        },
+        {
+          "probabilities": [
+            0.29447381547409357,
+            0.23084152646352482,
+            0.47468465806238197
+          ],
+          "scores": [
+            "1–1",
+            "1–2",
+            "0–1"
+          ]
+        },
+        {
+          "probabilities": [
+            0.3157748537843203,
+            0.2309189454791206,
+            0.45330620073655925
+          ],
+          "scores": [
+            "1–1",
+            "1–2",
+            "2–1"
+          ]
+        },
+        {
+          "probabilities": [
+            0.3443628478189826,
+            0.23011302370147307,
+            0.4255241284795454
+          ],
+          "scores": [
+            "1–1",
+            "1–2",
+            "2–1"
+          ]
+        }
+      ],
+      "learningVersion": "2026.11-shots-v1",
+      "modelVersion": "2026.11-club-balance",
+      "engineVersion": "2026.11-phase-0",
+      "dataSha256": "ebcc147e24d8b897d012053b0ab17e7a43cd9dbf0b8540696c5c8e89d30aa57a",
+      "simulationCount": 0,
+      "consistentScore": "1–2",
+      "actual": null,
+      "measurementVersion": "2026.11-phase-1",
+      "comparison": {
+        "release": {
+          "probabilities": [
+            0.273355946546644,
+            0.23014938742057198,
+            0.4964946660327842
+          ],
+          "consistentScore": "1–2",
+          "scores": [
+            "1–1",
+            "1–2",
+            "0–1"
+          ]
+        },
+        "frequency": {
+          "probabilities": [
+            0.4818181818181818,
+            0.15454545454545454,
+            0.36363636363636365
+          ],
+          "consistentScore": "2–1",
+          "scores": [
+            "2–1",
+            "1–0",
+            "1–2"
+          ]
+        },
+        "elo": {
+          "probabilities": [
+            0.43933189882008733,
+            0.15431049913879238,
+            0.4063576020411203
+          ],
+          "consistentScore": "2–1",
+          "scores": [
+            "1–2",
+            "2–1",
+            "1–0"
+          ]
+        },
+        "poisson": {
+          "probabilities": [
+            0.20909243867544589,
+            0.21420368958591932,
+            0.5767038717386348
+          ],
+          "consistentScore": "1–2",
+          "scores": [
+            "1–2",
+            "1–1",
+            "0–2"
+          ]
+        },
+        "uncertainty": {
+          "probabilities": [
+            0.27849628776245056,
+            0.22745173872890714,
+            0.4940519735086433
+          ],
+          "consistentScore": "1–2",
+          "scores": [
+            "1–1",
+            "1–2",
+            "0–1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "TUR_1_super-lig|2026-11-30|besiktas|galatasaray",
+      "scope": "TUR_1_super-lig",
+      "league": "Süper Lig",
+      "date": "2026-11-30",
+      "home": "Besiktas",
+      "away": "Galatasaray",
+      "savedAt": 1795897539186,
+      "kickoff": 1796061600000,
+      "model": "Poisson + Elo · dengeli rakip gücü · 2026.11-club-balance",
+      "probabilities": [
+        0.4602056042081243,
+        0.21981697464991287,
+        0.31997742114196315
+      ],
+      "scores": [
+        "1–1",
+        "2–1",
+        "1–2"
+      ],
+      "rates": [
+        1.9193583538862002,
+        1.5762836129244435
+      ],
+      "candidates": [
+        {
+          "probabilities": [
+            0.4602056042081243,
+            0.21981697464991287,
+            0.31997742114196315
+          ],
+          "scores": [
+            "1–1",
+            "2–1",
+            "1–2"
+          ]
+        },
+        {
+          "probabilities": [
+            0.4570914382385924,
+            0.220716406506164,
+            0.3221921552552441
+          ],
+          "scores": [
+            "1–1",
+            "2–1",
+            "1–2"
+          ]
+        },
+        {
+          "probabilities": [
+            0.4539622421465692,
+            0.22161516273871718,
+            0.3244225951147123
+          ],
+          "scores": [
+            "1–1",
+            "2–1",
+            "1–2"
+          ]
+        },
+        {
+          "probabilities": [
+            0.4497665584855677,
+            0.22281229492475396,
+            0.3274211465896795
+          ],
+          "scores": [
+            "1–1",
+            "2–1",
+            "1–2"
+          ]
+        }
+      ],
+      "learningVersion": "2026.11-shots-v1",
+      "modelVersion": "2026.11-club-balance",
+      "engineVersion": "2026.11-phase-0",
+      "dataSha256": "04c43ee55d113942072edb1b90fb7a7687b5dab8601370324a324b5975a90bfe",
+      "simulationCount": 0,
+      "consistentScore": "2–1",
+      "actual": null,
+      "measurementVersion": "2026.11-phase-1",
+      "comparison": {
+        "release": {
+          "probabilities": [
+            0.4602056042081243,
+            0.21981697464991287,
+            0.31997742114196315
+          ],
+          "consistentScore": "2–1",
+          "scores": [
+            "1–1",
+            "2–1",
+            "1–2"
+          ]
+        },
+        "frequency": {
+          "probabilities": [
+            0.4818181818181818,
+            0.15454545454545454,
+            0.36363636363636365
+          ],
+          "consistentScore": "2–1",
+          "scores": [
+            "2–1",
+            "1–0",
+            "1–2"
+          ]
+        },
+        "elo": {
+          "probabilities": [
+            0.4556735260461189,
+            0.153634451569735,
+            0.39069202238414613
+          ],
+          "consistentScore": "2–1",
+          "scores": [
+            "1–2",
+            "2–1",
+            "1–0"
+          ]
+        },
+        "poisson": {
+          "probabilities": [
+            0.5405529409008859,
+            0.21327790822021497,
+            0.24616915087889996
+          ],
+          "consistentScore": "2–1",
+          "scores": [
+            "2–1",
+            "1–1",
+            "2–0"
+          ]
+        },
+        "uncertainty": {
+          "probabilities": [
+            0.4595410422402284,
+            0.21579055876508518,
+            0.32466839899468697
+          ],
+          "consistentScore": "2–1",
+          "scores": [
+            "1–1",
+            "2–1",
+            "1–2"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ESP_1_la-liga|2026-11-30|rcdespanyoldebarcelona|getafecf",
+      "scope": "ESP_1_la-liga",
+      "league": "La Liga",
+      "date": "2026-11-30",
+      "home": "RCD Espanyol de Barcelona",
+      "away": "Getafe CF",
+      "savedAt": 1795897539186,
+      "kickoff": 1796068800000,
+      "model": "Poisson + Elo · dengeli rakip gücü · 2026.11-club-balance",
+      "probabilities": [
+        0.5230350214102149,
+        0.29226055477477686,
+        0.18470442381500812
+      ],
+      "scores": [
+        "1–0",
+        "0–0",
+        "2–0"
+      ],
+      "rates": [
+        1.2890924973233857,
+        0.6391791614967187
+      ],
+      "candidates": [
+        {
+          "probabilities": [
+            0.5230350214102149,
+            0.29226055477477686,
+            0.18470442381500812
+          ],
+          "scores": [
+            "1–0",
+            "0–0",
+            "2–0"
+          ]
+        },
+        {
+          "probabilities": [
+            0.5169834826568371,
+            0.28767142151049485,
+            0.19534509583266868
+          ],
+          "scores": [
+            "1–0",
+            "0–0",
+            "1–1"
+          ]
+        },
+        {
+          "probabilities": [
+            0.5110714254791319,
+            0.2832780787517306,
+            0.20565049576913766
+          ],
+          "scores": [
+            "1–0",
+            "0–0",
+            "1–1"
+          ]
+        },
+        {
+          "probabilities": [
+            0.5033981385325365,
+            0.2776976785811276,
+            0.21890418288633623
+          ],
+          "scores": [
+            "1–0",
+            "1–1",
+            "0–0"
+          ]
+        }
+      ],
+      "learningVersion": "2026.11-shots-v1",
+      "modelVersion": "2026.11-club-balance",
+      "engineVersion": "2026.11-phase-0",
+      "dataSha256": "a829dd441ec487ad0445c582b716e3ced5fdcfc97cb894cbba0f98a47a972538",
+      "simulationCount": 0,
+      "consistentScore": "1–0",
+      "actual": null,
+      "measurementVersion": "2026.11-phase-1",
+      "comparison": {
+        "release": {
+          "probabilities": [
+            0.5230350214102149,
+            0.29226055477477686,
+            0.18470442381500812
+          ],
+          "consistentScore": "1–0",
+          "scores": [
+            "1–0",
+            "0–0",
+            "2–0"
+          ]
+        },
+        "frequency": {
+          "probabilities": [
+            0.43846153846153846,
+            0.25384615384615383,
+            0.3076923076923077
+          ],
+          "consistentScore": "2–1",
+          "scores": [
+            "1–1",
+            "2–1",
+            "1–0"
+          ]
+        },
+        "elo": {
+          "probabilities": [
+            0.4758929070389185,
+            0.23808241616581519,
+            0.28602467679526633
+          ],
+          "consistentScore": "2–1",
+          "scores": [
+            "1–1",
+            "2–1",
+            "1–0"
+          ]
+        },
+        "poisson": {
+          "probabilities": [
+            0.6162362795719654,
+            0.27530115430284535,
+            0.10846256612518926
+          ],
+          "consistentScore": "1–0",
+          "scores": [
+            "1–0",
+            "0–0",
+            "2–0"
+          ]
+        },
+        "uncertainty": {
+          "probabilities": [
+            0.51898336753429,
+            0.293345464835686,
+            0.18767116763002367
+          ],
+          "consistentScore": "1–0",
+          "scores": [
+            "1–0",
+            "0–0",
+            "2–0"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ITA_1_serie-a|2026-11-30|lecce|atalanta",
+      "scope": "ITA_1_serie-a",
+      "league": "Serie A",
+      "date": "2026-11-30",
+      "home": "Lecce",
+      "away": "Atalanta",
+      "savedAt": 1795897539186,
+      "kickoff": 1796059800000,
+      "model": "Poisson + Elo · dengeli rakip gücü · 2026.11-club-balance",
+      "probabilities": [
+        0.31621972141151516,
+        0.22506532949093355,
+        0.4587149490975513
+      ],
+      "scores": [
+        "1–1",
+        "1–2",
+        "2–1"
+      ],
+      "rates": [
+        1.5033705624810332,
+        1.8452662431412075
+      ],
+      "candidates": [
+        {
+          "probabilities": [
+            0.31621972141151516,
+            0.22506532949093355,
+            0.4587149490975513
+          ],
+          "scores": [
+            "1–1",
+            "1–2",
+            "2–1"
+          ]
+        },
+        {
+          "probabilities": [
+            0.3276602772440248,
+            0.22555564863357555,
+            0.4467840741224
+          ],
+          "scores": [
+            "1–1",
+            "1–2",
+            "2–1"
+          ]
+        },
+        {
+          "probabilities": [
+            0.3391885611668714,
+            0.225867093946838,
+            0.43494434488629086
+          ],
+          "scores": [
+            "1–1",
+            "1–2",
+            "2–1"
+          ]
+        },
+        {
+          "probabilities": [
+            0.35468110430015165,
+            0.22600663023095774,
+            0.4193122654688913
+          ],
+          "scores": [
+            "1–1",
+            "1–2",
+            "2–1"
+          ]
+        }
+      ],
+      "learningVersion": "2026.11-shots-v1",
+      "modelVersion": "2026.11-club-balance",
+      "engineVersion": "2026.11-phase-0",
+      "dataSha256": "90568ace00a39c1cefc33d851924b66b5dc60d0d57c31b828bfe42ce48ffe9f2",
+      "simulationCount": 0,
+      "consistentScore": "1–2",
+      "actual": null,
+      "measurementVersion": "2026.11-phase-1",
+      "comparison": {
+        "release": {
+          "probabilities": [
+            0.31621972141151516,
+            0.22506532949093355,
+            0.4587149490975513
+          ],
+          "consistentScore": "1–2",
+          "scores": [
+            "1–1",
+            "1–2",
+            "2–1"
+          ]
+        },
+        "frequency": {
+          "probabilities": [
+            0.47107438016528924,
+            0.18181818181818182,
+            0.34710743801652894
+          ],
+          "consistentScore": "2–1",
+          "scores": [
+            "2–1",
+            "1–1",
+            "2–0"
+          ]
+        },
+        "elo": {
+          "probabilities": [
+            0.44554501906335986,
+            0.18043344827908353,
+            0.37402153265755667
+          ],
+          "consistentScore": "2–1",
+          "scores": [
+            "2–1",
+            "1–1",
+            "2–0"
+          ]
+        },
+        "poisson": {
+          "probabilities": [
+            0.24820354451745644,
+            0.21534527862929947,
+            0.5364511768532441
+          ],
+          "consistentScore": "1–2",
+          "scores": [
+            "1–2",
+            "1–1",
+            "0–2"
+          ]
+        },
+        "uncertainty": {
+          "probabilities": [
+            0.3207179627695835,
+            0.2213133324981086,
+            0.4579687047323076
+          ],
+          "consistentScore": "1–2",
+          "scores": [
+            "1–1",
+            "1–2",
+            "2–1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ITA_1_serie-a|2026-11-30|cagliari|milan",
+      "scope": "ITA_1_serie-a",
+      "league": "Serie A",
+      "date": "2026-11-30",
+      "home": "Cagliari",
+      "away": "Milan",
+      "savedAt": 1795897539186,
+      "kickoff": 1796067900000,
+      "model": "Poisson + Elo · dengeli rakip gücü · 2026.11-club-balance",
+      "probabilities": [
+        0.2265378445259893,
+        0.2575116627337807,
+        0.5159504927402303
+      ],
+      "scores": [
+        "0–1",
+        "1–1",
+        "0–2"
+      ],
+      "rates": [
+        0.9204890332390968,
+        1.5327541403085565
+      ],
+      "candidates": [
+        {
+          "probabilities": [
+            0.2265378445259893,
+            0.2575116627337807,
+            0.5159504927402303
+          ],
+          "scores": [
+            "0–1",
+            "1–1",
+            "0–2"
+          ]
+        },
+        {
+          "probabilities": [
+            0.2434554094800586,
+            0.2567686018858679,
+            0.4997759886340743
+          ],
+          "scores": [
+            "0–1",
+            "1–1",
+            "0–2"
+          ]
+        },
+        {
+          "probabilities": [
+            0.2603105025284606,
+            0.2556916299769128,
+            0.4839978674946269
+          ],
+          "scores": [
+            "1–1",
+            "0–1",
+            "1–2"
+          ]
+        },
+        {
+          "probabilities": [
+            0.2826506000347832,
+            0.2537777779017988,
+            0.4635716220634189
+          ],
+          "scores": [
+            "1–1",
+            "0–1",
+            "1–2"
+          ]
+        }
+      ],
+      "learningVersion": "2026.11-shots-v1",
+      "modelVersion": "2026.11-club-balance",
+      "engineVersion": "2026.11-phase-0",
+      "dataSha256": "33406330bfa083dae24346fa4f96fb97d81d034d5ffc286e807ef913fc1cb42d",
+      "simulationCount": 0,
+      "consistentScore": "0–1",
+      "actual": null,
+      "measurementVersion": "2026.11-phase-1",
+      "comparison": {
+        "release": {
+          "probabilities": [
+            0.2265378445259893,
+            0.2575116627337807,
+            0.5159504927402303
+          ],
+          "consistentScore": "0–1",
+          "scores": [
+            "0–1",
+            "1–1",
+            "0–2"
+          ]
+        },
+        "frequency": {
+          "probabilities": [
+            0.47107438016528924,
+            0.18181818181818182,
+            0.34710743801652894
+          ],
+          "consistentScore": "2–1",
+          "scores": [
+            "2–1",
+            "1–1",
+            "2–0"
+          ]
+        },
+        "elo": {
+          "probabilities": [
+            0.39046406846555043,
+            0.18143378069225286,
+            0.42810215084219677
+          ],
+          "consistentScore": "0–2",
+          "scores": [
+            "0–2",
+            "1–2",
+            "1–1"
+          ]
+        },
+        "poisson": {
+          "probabilities": [
+            0.17133340258770333,
+            0.2531832850032362,
+            0.5754833124090611
+          ],
+          "consistentScore": "0–1",
+          "scores": [
+            "0–1",
+            "0–2",
+            "1–1"
+          ]
+        },
+        "uncertainty": {
+          "probabilities": [
+            0.23085767464812834,
+            0.2568482407353988,
+            0.5122940846164743
+          ],
+          "consistentScore": "0–1",
+          "scores": [
+            "0–1",
+            "1–1",
+            "0–2"
           ]
         }
       }
