@@ -646,7 +646,10 @@
         "tail": 2.0317081350640365e-14,
         "proposals": 119559203
       },
-      "actual": null
+      "actual": [
+        1,
+        2
+      ]
     },
     {
       "id": "2026-11-29|corum|kocaelispor",
@@ -885,10 +888,10 @@
     }
   ],
   "score": {
-    "n": 12,
-    "winner": 9,
-    "score": 2,
+    "n": 13,
+    "winner": 10,
+    "score": 3,
     "globalScore": 0,
-    "top3": 5
+    "top3": 6
   }
 }
