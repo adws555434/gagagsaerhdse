@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-28T20:25:39.186Z",
+  "checked": "2026-11-29T02:33:52.024Z",
   "source": "open-matchday / Mart Jürisoo / UEFA",
   "coverage": 7,
   "feeds": [
@@ -10786,7 +10786,10 @@
       "dataSha256": "73dd592b1fd74930981bb4be8e78b1ec8e7acf3e35d67ca15c1d1a58927838bd",
       "simulationCount": 0,
       "consistentScore": "1–0",
-      "actual": null,
+      "actual": [
+        3,
+        1
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -10854,7 +10857,8 @@
             "0–1"
           ]
         }
-      }
+      },
+      "settledAt": 1795919632024
     },
     {
       "id": "ESP_1_la-liga|2026-11-28|realbetis|rayovallecano",
@@ -10936,7 +10940,10 @@
       "dataSha256": "84630c134cd84e3c8ce25cab2cc3fbfce8b91bb3184d7e7653fd58ff494ad1cf",
       "simulationCount": 0,
       "consistentScore": "2–1",
-      "actual": null,
+      "actual": [
+        0,
+        1
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -11004,7 +11011,8 @@
             "1–1"
           ]
         }
-      }
+      },
+      "settledAt": 1795919632024
     },
     {
       "id": "GER_1_bundesliga|2026-11-28|1fckoln|sv07elversberg",
@@ -11086,7 +11094,10 @@
       "dataSha256": "b0d4be198dfe619c71c89e4ae715efcefee320ece5b41299754c927ec189d250",
       "simulationCount": 0,
       "consistentScore": "1–0",
-      "actual": null,
+      "actual": [
+        5,
+        0
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -11154,7 +11165,8 @@
             "2–1"
           ]
         }
-      }
+      },
+      "settledAt": 1795919632024
     },
     {
       "id": "GER_1_bundesliga|2026-11-28|1fsvmainz05|1fcunionberlin",
@@ -11236,7 +11248,10 @@
       "dataSha256": "b08c72cda793caca3375ab6d718c04a6ba001d0d860654ffa15176328de61d84",
       "simulationCount": 0,
       "consistentScore": "2–1",
-      "actual": null,
+      "actual": [
+        2,
+        1
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -11304,7 +11319,8 @@
             "2–0"
           ]
         }
-      }
+      },
+      "settledAt": 1795919632024
     },
     {
       "id": "GER_1_bundesliga|2026-11-28|hamburgersv|fcbayernmunchen",
@@ -11386,7 +11402,10 @@
       "dataSha256": "264435b816cfda051676e72554e97208e87337532c14e48064080d165a39626a",
       "simulationCount": 0,
       "consistentScore": "1–2",
-      "actual": null,
+      "actual": [
+        0,
+        0
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -11454,7 +11473,8 @@
             "0–2"
           ]
         }
-      }
+      },
+      "settledAt": 1795919632024
     },
     {
       "id": "GER_1_bundesliga|2026-11-28|scpaderborn07|fcschalke04",
@@ -11536,7 +11556,10 @@
       "dataSha256": "2ac6c1567600526259ad537cbde5a7791086a0383e5deea5d94ab4386c8c528f",
       "simulationCount": 0,
       "consistentScore": "1–0",
-      "actual": null,
+      "actual": [
+        8,
+        1
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -11604,7 +11627,8 @@
             "1–1"
           ]
         }
-      }
+      },
+      "settledAt": 1795919632024
     },
     {
       "id": "ITA_1_serie-a|2026-11-28|frosinone|parma",
@@ -11686,7 +11710,10 @@
       "dataSha256": "515d4748b07d2f784cebd370413e28c486ababb15b41675694419227d136ba18",
       "simulationCount": 0,
       "consistentScore": "2–1",
-      "actual": null,
+      "actual": [
+        3,
+        0
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -11754,7 +11781,8 @@
             "1–1"
           ]
         }
-      }
+      },
+      "settledAt": 1795919632024
     },
     {
       "id": "TUR_1_super-lig|2026-11-28|gaziantep|amedspor",
@@ -18210,103 +18238,103 @@
   "marketValidation": {
     "version": "2026.11-phase-2-live",
     "counts": {
-      "release": 64,
+      "release": 71,
       "market": 0,
       "marketScore": 0
     },
     "metrics": {
       "release": {
-        "n": 64,
-        "logLoss": 0.9786380064453081,
-        "rps": 0.20105124868522076,
+        "n": 71,
+        "logLoss": 0.978322028098947,
+        "rps": 0.202815487748042,
         "result": {
-          "hits": 37,
-          "n": 64,
-          "rate": 0.578125,
+          "hits": 42,
+          "n": 71,
+          "rate": 0.5915492957746479,
           "interval95": [
-            0.456100315400829,
-            0.6913021752565451
+            0.47538781849423417,
+            0.6983126973007014
           ]
         },
         "score": {
-          "hits": 4,
-          "n": 64,
-          "rate": 0.0625,
+          "hits": 5,
+          "n": 71,
+          "rate": 0.07042253521126761,
           "interval95": [
-            0.024571201396618017,
-            0.14997485092208662
+            0.030453602439710924,
+            0.15449013113789908
           ]
         },
         "top3": {
-          "hits": 18,
-          "n": 64,
-          "rate": 0.28125,
+          "hits": 19,
+          "n": 71,
+          "rate": 0.2676056338028169,
           "interval95": [
-            0.18593372333727837,
-            0.40133930282207403
+            0.17852803486507762,
+            0.3805398865785474
           ]
         },
         "tiers": [
           {
             "label": "%45 altı",
             "coverage": {
-              "hits": 16,
-              "n": 64,
-              "rate": 0.25,
+              "hits": 18,
+              "n": 71,
+              "rate": 0.2535211267605634,
               "interval95": [
-                0.16014926530970577,
-                0.36816276458669694
+                0.16680551163187113,
+                0.36553925353561006
               ]
             },
             "accuracy": {
-              "hits": 8,
-              "n": 16,
-              "rate": 0.5,
+              "hits": 10,
+              "n": 18,
+              "rate": 0.5555555555555556,
               "interval95": [
-                0.27999563610326017,
-                0.7200043638967398
+                0.33716415642042774,
+                0.7544048187299437
               ]
             }
           },
           {
             "label": "%45–55",
             "coverage": {
-              "hits": 28,
-              "n": 64,
-              "rate": 0.4375,
+              "hits": 29,
+              "n": 71,
+              "rate": 0.4084507042253521,
               "interval95": [
-                0.3229400970440308,
-                0.5591379104300699
+                0.30168730269929867,
+                0.5246121815057658
               ]
             },
             "accuracy": {
-              "hits": 18,
-              "n": 28,
-              "rate": 0.6428571428571429,
+              "hits": 19,
+              "n": 29,
+              "rate": 0.6551724137931034,
               "interval95": [
-                0.4583030651442781,
-                0.7929417049226233
+                0.47345104090476137,
+                0.80059281473325
               ]
             }
           },
           {
             "label": "%55–65",
             "coverage": {
-              "hits": 9,
-              "n": 64,
-              "rate": 0.140625,
+              "hits": 13,
+              "n": 71,
+              "rate": 0.18309859154929578,
               "interval95": [
-                0.0757857255603086,
-                0.24616281741577023
+                0.11024726104284899,
+                0.2884817227439125
               ]
             },
             "accuracy": {
-              "hits": 3,
-              "n": 9,
-              "rate": 0.3333333333333333,
+              "hits": 5,
+              "n": 13,
+              "rate": 0.38461538461538464,
               "interval95": [
-                0.1205838183869109,
-                0.6457978644196036
+                0.17709707797762575,
+                0.6447710848733431
               ]
             }
           },
@@ -18314,11 +18342,11 @@
             "label": "%65+",
             "coverage": {
               "hits": 11,
-              "n": 64,
-              "rate": 0.171875,
+              "n": 71,
+              "rate": 0.15492957746478872,
               "interval95": [
-                0.09877742301244645,
-                0.282132116226582
+                0.08877304270169767,
+                0.25650962853277587
               ]
             },
             "accuracy": {
