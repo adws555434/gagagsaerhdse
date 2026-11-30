@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-30T02:43:21.379Z",
+  "checked": "2026-11-30T09:08:25.514Z",
   "source": "open-matchday / Mart Jürisoo / UEFA",
   "coverage": 7,
   "feeds": [
@@ -14174,7 +14174,10 @@
       "dataSha256": "dc9bdc729e36b79dd4139ed853dd7b1a18704c732f91272896f6e70d07fe4b2e",
       "simulationCount": 0,
       "consistentScore": "1–2",
-      "actual": null,
+      "actual": [
+        0,
+        1
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -14242,7 +14245,8 @@
             "1–2"
           ]
         }
-      }
+      },
+      "settledAt": 1796029705514
     },
     {
       "id": "TUR_1_super-lig|2026-11-29|eyupspor|istanbulbasaksehir",
@@ -14324,7 +14328,10 @@
       "dataSha256": "dbf0efffaf8d1e8bc630fa14c1a6ee1a1032cf48bcfa8a7865d9a6d2e7733714",
       "simulationCount": 0,
       "consistentScore": "0–1",
-      "actual": null,
+      "actual": [
+        1,
+        5
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -14392,7 +14399,8 @@
             "1–1"
           ]
         }
-      }
+      },
+      "settledAt": 1796029705514
     },
     {
       "id": "ENG_1_premier-league|2026-11-29|everton|liverpool",
@@ -14474,7 +14482,10 @@
       "dataSha256": "11a5f130419c08ad4d54be493e9e91d504036c3a01c49191dd622b71b0d1a4cf",
       "simulationCount": 0,
       "consistentScore": "0–1",
-      "actual": null,
+      "actual": [
+        1,
+        1
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -14542,7 +14553,8 @@
             "1–0"
           ]
         }
-      }
+      },
+      "settledAt": 1796029705514
     },
     {
       "id": "ENG_1_premier-league|2026-11-29|brighton|newcastle",
@@ -14624,7 +14636,10 @@
       "dataSha256": "3fa4d598efd22b3d9a3c6217ca5fba5647b83896ebf9fb63c7dc7f9f47c0bc76",
       "simulationCount": 0,
       "consistentScore": "2–0",
-      "actual": null,
+      "actual": [
+        0,
+        1
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -14692,7 +14707,8 @@
             "1–0"
           ]
         }
-      }
+      },
+      "settledAt": 1796029705514
     },
     {
       "id": "ENG_1_premier-league|2026-11-29|crystalpalace|hull",
@@ -14774,7 +14790,10 @@
       "dataSha256": "66ad34808090ef0e1002ed4643d01485ea5987d2e8c869a13e5ab7f12d39a955",
       "simulationCount": 0,
       "consistentScore": "0–1",
-      "actual": null,
+      "actual": [
+        2,
+        3
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -14842,7 +14861,8 @@
             "1–2"
           ]
         }
-      }
+      },
+      "settledAt": 1796029705514
     },
     {
       "id": "ENG_1_premier-league|2026-11-29|fulham|bournemouth",
@@ -14924,7 +14944,10 @@
       "dataSha256": "af379561fc20106c629d2d464d3ab23afa764324ecd2db6a9352d3a67a045133",
       "simulationCount": 0,
       "consistentScore": "0–1",
-      "actual": null,
+      "actual": [
+        1,
+        2
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -14992,7 +15015,8 @@
             "1–0"
           ]
         }
-      }
+      },
+      "settledAt": 1796029705514
     },
     {
       "id": "ENG_1_premier-league|2026-11-29|sunderland|spurs",
@@ -15074,7 +15098,10 @@
       "dataSha256": "30a1e7341bdad44ac239d2f62703c3018a23a2715e2476254cafa49e6710425e",
       "simulationCount": 0,
       "consistentScore": "0–1",
-      "actual": null,
+      "actual": [
+        0,
+        2
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -15142,7 +15169,8 @@
             "1–0"
           ]
         }
-      }
+      },
+      "settledAt": 1796029705514
     },
     {
       "id": "ESP_1_la-liga|2026-11-29|valenciacf|caosasuna",
@@ -15224,7 +15252,10 @@
       "dataSha256": "fd018c8da46c2da5c8aba24340e7f89683ddab2f1e142eb97f816ea9201f9042",
       "simulationCount": 0,
       "consistentScore": "1–0",
-      "actual": null,
+      "actual": [
+        1,
+        1
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -15292,7 +15323,8 @@
             "0–1"
           ]
         }
-      }
+      },
+      "settledAt": 1796029705514
     },
     {
       "id": "GER_1_bundesliga|2026-11-29|scfreiburg|rbleipzig",
@@ -15374,7 +15406,10 @@
       "dataSha256": "8b4e8fcf7b6ffe3e3f9dc9dd3c3b7edfcbf38adf88b346458c4f499206d9f954",
       "simulationCount": 0,
       "consistentScore": "2–1",
-      "actual": null,
+      "actual": [
+        2,
+        2
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -15442,7 +15477,8 @@
             "2–2"
           ]
         }
-      }
+      },
+      "settledAt": 1796029705514
     },
     {
       "id": "ITA_1_serie-a|2026-11-29|udinese|fiorentina",
@@ -15524,7 +15560,10 @@
       "dataSha256": "8f98ef7e65537b93e786ed658508c952c90c51350e6c9be0ffe08572e502b13c",
       "simulationCount": 0,
       "consistentScore": "1–2",
-      "actual": null,
+      "actual": [
+        1,
+        0
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -15592,7 +15631,8 @@
             "2–1"
           ]
         }
-      }
+      },
+      "settledAt": 1796029705514
     },
     {
       "id": "ITA_1_serie-a|2026-11-29|sassuolo|napoli",
@@ -15674,7 +15714,10 @@
       "dataSha256": "aa4e6befeb7da255cbebbd03e60435cfd72db64931bb503deddf57b3d86a0712",
       "simulationCount": 0,
       "consistentScore": "1–2",
-      "actual": null,
+      "actual": [
+        0,
+        0
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -15742,7 +15785,8 @@
             "0–2"
           ]
         }
-      }
+      },
+      "settledAt": 1796029705514
     },
     {
       "id": "FRA_1_ligue-1|2026-11-29|ajauxerre|olympiquedemarseille",
@@ -15824,7 +15868,10 @@
       "dataSha256": "51c57edf8f77afbc82c272a66a89391fda855796514ecd14860895f0dca5ce22",
       "simulationCount": 0,
       "consistentScore": "1–2",
-      "actual": null,
+      "actual": [
+        0,
+        2
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -15892,7 +15939,8 @@
             "0–1"
           ]
         }
-      }
+      },
+      "settledAt": 1796029705514
     },
     {
       "id": "TUR_1_super-lig|2026-11-29|fenerbahce|erzurumspor",
@@ -15974,7 +16022,10 @@
       "dataSha256": "32ff6087aa459fb30f1507e8709583f26bce904df69e4d643842461d86fc71f1",
       "simulationCount": 0,
       "consistentScore": "2–0",
-      "actual": null,
+      "actual": [
+        3,
+        0
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -16042,7 +16093,8 @@
             "1–0"
           ]
         }
-      }
+      },
+      "settledAt": 1796029705514
     },
     {
       "id": "ENG_1_premier-league|2026-11-29|arsenal|mancity",
@@ -16124,7 +16176,10 @@
       "dataSha256": "6511a16127148e397970e9a394fd95e1f176d5169b69bd1274ec12b35324deb5",
       "simulationCount": 0,
       "consistentScore": "1–0",
-      "actual": null,
+      "actual": [
+        2,
+        2
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -16192,7 +16247,8 @@
             "2–0"
           ]
         }
-      }
+      },
+      "settledAt": 1796029705514
     },
     {
       "id": "ESP_1_la-liga|2026-11-29|rcdeportivo|fcbarcelona",
@@ -16274,7 +16330,10 @@
       "dataSha256": "e9fe0c8ae0407167aeeead32eb028d1607693206e39aaf5e4734f154909ebe6e",
       "simulationCount": 0,
       "consistentScore": "1–2",
-      "actual": null,
+      "actual": [
+        1,
+        5
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -16342,7 +16401,8 @@
             "0–2"
           ]
         }
-      }
+      },
+      "settledAt": 1796029705514
     },
     {
       "id": "ESP_1_la-liga|2026-11-29|celta|villarrealcf",
@@ -16424,7 +16484,10 @@
       "dataSha256": "6cab34813a125e368b64fa81b6cb16a29ee3ba572a081a5401a0715ef8f35779",
       "simulationCount": 0,
       "consistentScore": "1–0",
-      "actual": null,
+      "actual": [
+        1,
+        2
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -16492,7 +16555,8 @@
             "0–0"
           ]
         }
-      }
+      },
+      "settledAt": 1796029705514
     },
     {
       "id": "ESP_1_la-liga|2026-11-29|realsociedad|sevillafc",
@@ -16574,7 +16638,10 @@
       "dataSha256": "98c5b722c1fdb37d788ebac3ea6d0b26fbd922f21652f136a40b7bcf4833ad62",
       "simulationCount": 0,
       "consistentScore": "2–1",
-      "actual": null,
+      "actual": [
+        2,
+        4
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -16642,7 +16709,8 @@
             "1–2"
           ]
         }
-      }
+      },
+      "settledAt": 1796029705514
     },
     {
       "id": "GER_1_bundesliga|2026-11-29|tsghoffenheim|fcaugsburg",
@@ -16724,7 +16792,10 @@
       "dataSha256": "4e66b997fc267d5a780e1060444083d9b16f04a636c90f237fb8c14434ee9169",
       "simulationCount": 0,
       "consistentScore": "2–1",
-      "actual": null,
+      "actual": [
+        0,
+        4
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -16792,7 +16863,8 @@
             "1–1"
           ]
         }
-      }
+      },
+      "settledAt": 1796029705514
     },
     {
       "id": "GER_1_bundesliga|2026-11-29|borussiadortmund|bayer04leverkusen",
@@ -16874,7 +16946,10 @@
       "dataSha256": "d1dd432497e6be30a7c0cdd9ef80ded542da47d713edc78e07b4b87f36978887",
       "simulationCount": 0,
       "consistentScore": "2–1",
-      "actual": null,
+      "actual": [
+        1,
+        2
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -16942,7 +17017,8 @@
             "1–0"
           ]
         }
-      }
+      },
+      "settledAt": 1796029705514
     },
     {
       "id": "ITA_1_serie-a|2026-11-29|roma|monza",
@@ -17024,7 +17100,10 @@
       "dataSha256": "8c83d20ec9e4e104d856197ccfb4dc01d20dd48e32d08634fcc8125ba6125c62",
       "simulationCount": 0,
       "consistentScore": "3–1",
-      "actual": null,
+      "actual": [
+        4,
+        0
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -17092,7 +17171,8 @@
             "3–0"
           ]
         }
-      }
+      },
+      "settledAt": 1796029705514
     },
     {
       "id": "ITA_1_serie-a|2026-11-29|como|juventus",
@@ -17174,7 +17254,10 @@
       "dataSha256": "9082c683f9f2679ef2e3a590890cb1b8998ed1e109436ba5b347b85b6d3526a4",
       "simulationCount": 0,
       "consistentScore": "1–0",
-      "actual": null,
+      "actual": [
+        3,
+        0
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -17242,7 +17325,8 @@
             "0–0"
           ]
         }
-      }
+      },
+      "settledAt": 1796029705514
     },
     {
       "id": "FRA_1_ligue-1|2026-11-29|toulousefc|staderennaisfc",
@@ -17324,7 +17408,10 @@
       "dataSha256": "73290e37cdebe6661600e2f57ceb1a239903dc6eed38f5130de898a82be68ee4",
       "simulationCount": 0,
       "consistentScore": "2–1",
-      "actual": null,
+      "actual": [
+        3,
+        2
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -17392,7 +17479,8 @@
             "1–2"
           ]
         }
-      }
+      },
+      "settledAt": 1796029705514
     },
     {
       "id": "FRA_1_ligue-1|2026-11-29|olympiquelyonnais|asmonaco",
@@ -17474,7 +17562,10 @@
       "dataSha256": "dcaa083524c2b47728a8ed86a925746c671c33ea1235832aca52b73d0de65c3e",
       "simulationCount": 0,
       "consistentScore": "1–0",
-      "actual": null,
+      "actual": [
+        1,
+        3
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -17542,7 +17633,8 @@
             "0–0"
           ]
         }
-      }
+      },
+      "settledAt": 1796029705514
     },
     {
       "id": "TUR_1_super-lig|2026-11-30|goztepe|trabzonspor",
@@ -18448,124 +18540,124 @@
   "marketValidation": {
     "version": "2026.11-phase-2-live",
     "counts": {
-      "release": 86,
+      "release": 109,
       "market": 0,
       "marketScore": 0
     },
     "metrics": {
       "release": {
-        "n": 86,
-        "logLoss": 0.9601767760524559,
-        "rps": 0.19933722595246525,
+        "n": 109,
+        "logLoss": 0.9791343064519767,
+        "rps": 0.20616575981925117,
         "result": {
-          "hits": 53,
-          "n": 86,
-          "rate": 0.6162790697674418,
+          "hits": 64,
+          "n": 109,
+          "rate": 0.5871559633027523,
           "interval95": [
-            0.5106287727439646,
-            0.7119855999802814
+            0.4932991419382305,
+            0.6750786883253
           ]
         },
         "score": {
           "hits": 6,
-          "n": 86,
-          "rate": 0.06976744186046512,
+          "n": 109,
+          "rate": 0.05504587155963303,
           "interval95": [
-            0.032365414509921336,
-            0.14396140641036848
+            0.025469592397235466,
+            0.11491727415210894
           ]
         },
         "top3": {
-          "hits": 21,
-          "n": 86,
-          "rate": 0.2441860465116279,
+          "hits": 25,
+          "n": 109,
+          "rate": 0.22935779816513763,
           "interval95": [
-            0.16561965059864148,
-            0.34462872940801736
+            0.1604554595871688,
+            0.3166870674892366
           ]
         },
         "tiers": [
           {
             "label": "%45 altı",
             "coverage": {
-              "hits": 19,
-              "n": 86,
-              "rate": 0.22093023255813954,
+              "hits": 26,
+              "n": 109,
+              "rate": 0.23853211009174313,
               "interval95": [
-                0.14624907754332203,
-                0.3194764279184876
+                0.16829659850969678,
+                0.32656991069971175
               ]
             },
             "accuracy": {
-              "hits": 10,
-              "n": 19,
-              "rate": 0.5263157894736842,
+              "hits": 13,
+              "n": 26,
+              "rate": 0.5,
               "interval95": [
-                0.3170780924511316,
-                0.7267019483882042
+                0.3206059352575905,
+                0.6793940647424095
               ]
             }
           },
           {
             "label": "%45–55",
             "coverage": {
-              "hits": 36,
-              "n": 86,
-              "rate": 0.4186046511627907,
+              "hits": 45,
+              "n": 109,
+              "rate": 0.41284403669724773,
               "interval95": [
-                0.3200145026690673,
-                0.5241554364239606
+                0.32492131167469995,
+                0.5067008580617696
               ]
             },
             "accuracy": {
-              "hits": 24,
-              "n": 36,
-              "rate": 0.6666666666666666,
+              "hits": 28,
+              "n": 45,
+              "rate": 0.6222222222222222,
               "interval95": [
-                0.5033399787115652,
-                0.7978538117569468
+                0.47629934480889535,
+                0.7489191532786209
               ]
             }
           },
           {
             "label": "%55–65",
             "coverage": {
-              "hits": 19,
-              "n": 86,
-              "rate": 0.22093023255813954,
+              "hits": 22,
+              "n": 109,
+              "rate": 0.2018348623853211,
               "interval95": [
-                0.14624907754332203,
-                0.3194764279184876
+                0.13723724101363852,
+                0.28673333966375725
               ]
             },
             "accuracy": {
-              "hits": 11,
-              "n": 19,
-              "rate": 0.5789473684210527,
+              "hits": 12,
+              "n": 22,
+              "rate": 0.5454545454545454,
               "interval95": [
-                0.3627590353425504,
-                0.7685810871754576
+                0.3465979532073494,
+                0.7307970581918668
               ]
             }
           },
           {
             "label": "%65+",
             "coverage": {
-              "hits": 12,
-              "n": 86,
-              "rate": 0.13953488372093023,
+              "hits": 16,
+              "n": 109,
+              "rate": 0.14678899082568808,
               "interval95": [
-                0.08165847155571476,
-                0.22823697299912266
+                0.09241910768700462,
+                0.22520758019237191
               ]
             },
             "accuracy": {
-              "hits": 8,
-              "n": 12,
-              "rate": 0.6666666666666666,
+              "hits": 11,
+              "n": 16,
+              "rate": 0.6875,
               "interval95": [
-                0.39062208887279953,
-                0.8618799089087867
+                0.44404355834740666,
+                0.8583535614521796
               ]
             }
           }
