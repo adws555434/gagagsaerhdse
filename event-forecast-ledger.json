@@ -696,7 +696,10 @@
         "tail": 1.6986412276764895e-14,
         "proposals": 113909111
       },
-      "actual": null
+      "actual": [
+        0,
+        1
+      ]
     },
     {
       "id": "2026-11-29|eyupspor|basaksehir",
@@ -743,7 +746,10 @@
         "tail": 2.0317081350640365e-14,
         "proposals": 114339151
       },
-      "actual": null
+      "actual": [
+        1,
+        5
+      ]
     },
     {
       "id": "2026-11-29|fenerbahce|erzurumspor",
@@ -790,7 +796,10 @@
         "tail": 2.1760371282653068e-14,
         "proposals": 116107828
       },
-      "actual": null
+      "actual": [
+        3,
+        0
+      ]
     },
     {
       "id": "2026-11-30|goztepe|trabzonspor",
@@ -888,10 +897,10 @@
     }
   ],
   "score": {
-    "n": 13,
-    "winner": 10,
+    "n": 16,
+    "winner": 12,
     "score": 3,
     "globalScore": 0,
-    "top3": 6
+    "top3": 7
   }
 }
