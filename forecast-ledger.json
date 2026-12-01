@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-01T15:47:40.091Z",
+  "checked": "2026-12-01T21:37:27.443Z",
   "source": "open-matchday / Mart Jürisoo / UEFA",
   "coverage": 7,
   "feeds": [
@@ -17716,7 +17716,10 @@
       "dataSha256": "ebcc147e24d8b897d012053b0ab17e7a43cd9dbf0b8540696c5c8e89d30aa57a",
       "simulationCount": 0,
       "consistentScore": "1–2",
-      "actual": null,
+      "actual": [
+        0,
+        1
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -17784,7 +17787,8 @@
             "0–1"
           ]
         }
-      }
+      },
+      "settledAt": 1796161047443
     },
     {
       "id": "TUR_1_super-lig|2026-11-30|besiktas|galatasaray",
@@ -17866,7 +17870,10 @@
       "dataSha256": "04c43ee55d113942072edb1b90fb7a7687b5dab8601370324a324b5975a90bfe",
       "simulationCount": 0,
       "consistentScore": "2–1",
-      "actual": null,
+      "actual": [
+        1,
+        1
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -17934,7 +17941,8 @@
             "1–2"
           ]
         }
-      }
+      },
+      "settledAt": 1796161047443
     },
     {
       "id": "ESP_1_la-liga|2026-11-30|rcdespanyoldebarcelona|getafecf",
@@ -18016,7 +18024,10 @@
       "dataSha256": "a829dd441ec487ad0445c582b716e3ced5fdcfc97cb894cbba0f98a47a972538",
       "simulationCount": 0,
       "consistentScore": "1–0",
-      "actual": null,
+      "actual": [
+        0,
+        0
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -18084,7 +18095,8 @@
             "2–0"
           ]
         }
-      }
+      },
+      "settledAt": 1796161047443
     },
     {
       "id": "ITA_1_serie-a|2026-11-30|lecce|atalanta",
@@ -18166,7 +18178,10 @@
       "dataSha256": "90568ace00a39c1cefc33d851924b66b5dc60d0d57c31b828bfe42ce48ffe9f2",
       "simulationCount": 0,
       "consistentScore": "1–2",
-      "actual": null,
+      "actual": [
+        1,
+        2
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -18234,7 +18249,8 @@
             "2–1"
           ]
         }
-      }
+      },
+      "settledAt": 1796161047443
     },
     {
       "id": "ITA_1_serie-a|2026-11-30|cagliari|milan",
@@ -18316,7 +18332,10 @@
       "dataSha256": "33406330bfa083dae24346fa4f96fb97d81d034d5ffc286e807ef913fc1cb42d",
       "simulationCount": 0,
       "consistentScore": "0–1",
-      "actual": null,
+      "actual": [
+        0,
+        1
+      ],
       "measurementVersion": "2026.11-phase-1",
       "comparison": {
         "release": {
@@ -18384,7 +18403,8 @@
             "0–2"
           ]
         }
-      }
+      },
+      "settledAt": 1796161047443
     },
     {
       "id": "ENG_1_premier-league|2026-12-01|coventry|ipswich",
@@ -20035,45 +20055,195 @@
           ]
         }
       }
+    },
+    {
+      "id": "ENG_1_premier-league|2026-12-03|spurs|fulham",
+      "scope": "ENG_1_premier-league",
+      "league": "Premier League",
+      "date": "2026-12-03",
+      "home": "Spurs",
+      "away": "Fulham",
+      "savedAt": 1796161047443,
+      "kickoff": 1796328000000,
+      "model": "Poisson + Elo · dengeli rakip gücü · 2026.11-club-balance",
+      "probabilities": [
+        0.4701741941239025,
+        0.30692150186695594,
+        0.22290430400914102
+      ],
+      "scores": [
+        "1–0",
+        "0–0",
+        "1–1"
+      ],
+      "rates": [
+        1.1783009292082025,
+        0.7118722974353432
+      ],
+      "candidates": [
+        {
+          "probabilities": [
+            0.4701741941239025,
+            0.30692150186695594,
+            0.22290430400914102
+          ],
+          "scores": [
+            "1–0",
+            "0–0",
+            "1–1"
+          ]
+        },
+        {
+          "probabilities": [
+            0.4747687496674188,
+            0.29794630390425925,
+            0.22728494642832187
+          ],
+          "scores": [
+            "1–0",
+            "0–0",
+            "1–1"
+          ]
+        },
+        {
+          "probabilities": [
+            0.4790502409427359,
+            0.28965528086600184,
+            0.23129447819126236
+          ],
+          "scores": [
+            "1–0",
+            "1–1",
+            "0–0"
+          ]
+        },
+        {
+          "probabilities": [
+            0.4843309340986006,
+            0.27953904695851983,
+            0.2361300189428797
+          ],
+          "scores": [
+            "1–0",
+            "1–1",
+            "0–0"
+          ]
+        }
+      ],
+      "learningVersion": "2026.11-shots-v1",
+      "modelVersion": "2026.11-club-balance",
+      "engineVersion": "2026.11-phase-0",
+      "dataSha256": "671cb092ec0523e4945c4718ce4ba84984504e1f8afb146b60a321796baa313c",
+      "simulationCount": 0,
+      "consistentScore": "1–0",
+      "actual": null,
+      "measurementVersion": "2026.11-phase-1",
+      "comparison": {
+        "release": {
+          "probabilities": [
+            0.4701741941239025,
+            0.30692150186695594,
+            0.22290430400914102
+          ],
+          "consistentScore": "1–0",
+          "scores": [
+            "1–0",
+            "0–0",
+            "1–1"
+          ]
+        },
+        "frequency": {
+          "probabilities": [
+            0.4166666666666667,
+            0.275,
+            0.30833333333333335
+          ],
+          "consistentScore": "2–0",
+          "scores": [
+            "2–0",
+            "0–1",
+            "1–1"
+          ]
+        },
+        "elo": {
+          "probabilities": [
+            0.48647651000488246,
+            0.2505440675261808,
+            0.2629794224689368
+          ],
+          "consistentScore": "2–0",
+          "scores": [
+            "2–0",
+            "1–1",
+            "0–1"
+          ]
+        },
+        "poisson": {
+          "probabilities": [
+            0.49022109006186243,
+            0.30993895052333476,
+            0.1998399594148031
+          ],
+          "consistentScore": "1–0",
+          "scores": [
+            "1–0",
+            "0–0",
+            "1–1"
+          ]
+        },
+        "uncertainty": {
+          "probabilities": [
+            0.46721547124292434,
+            0.30723076359142837,
+            0.2255537651656475
+          ],
+          "consistentScore": "1–0",
+          "scores": [
+            "1–0",
+            "0–0",
+            "1–1"
+          ]
+        }
+      }
     }
   ],
   "marketValidation": {
     "version": "2026.11-phase-2-live",
     "counts": {
-      "release": 109,
+      "release": 114,
       "market": 0,
       "marketScore": 0
     },
     "metrics": {
       "release": {
-        "n": 109,
-        "logLoss": 0.9791343064519767,
-        "rps": 0.20616575981925117,
+        "n": 114,
+        "logLoss": 0.9790523005976591,
+        "rps": 0.20426684465108422,
         "result": {
-          "hits": 64,
-          "n": 109,
-          "rate": 0.5871559633027523,
+          "hits": 67,
+          "n": 114,
+          "rate": 0.5877192982456141,
           "interval95": [
-            0.4932991419382305,
-            0.6750786883253
+            0.4959386032736192,
+            0.6737809521371104
           ]
         },
         "score": {
-          "hits": 6,
-          "n": 109,
-          "rate": 0.05504587155963303,
+          "hits": 8,
+          "n": 114,
+          "rate": 0.07017543859649122,
           "interval95": [
-            0.025469592397235466,
-            0.11491727415210894
+            0.03598534342897001,
+            0.13238883505845525
           ]
         },
         "top3": {
-          "hits": 25,
-          "n": 109,
-          "rate": 0.22935779816513763,
+          "hits": 30,
+          "n": 114,
+          "rate": 0.2631578947368421,
           "interval95": [
-            0.1604554595871688,
-            0.3166870674892366
+            0.19099959984159787,
+            0.3507576005494324
           ]
         },
         "tiers": [
@@ -20081,11 +20251,11 @@
             "label": "%45 altı",
             "coverage": {
               "hits": 26,
-              "n": 109,
-              "rate": 0.23853211009174313,
+              "n": 114,
+              "rate": 0.22807017543859648,
               "interval95": [
-                0.16829659850969678,
-                0.32656991069971175
+                0.16066092236491547,
+                0.31320845586182294
               ]
             },
             "accuracy": {
@@ -20101,21 +20271,21 @@
           {
             "label": "%45–55",
             "coverage": {
-              "hits": 45,
-              "n": 109,
-              "rate": 0.41284403669724773,
+              "hits": 50,
+              "n": 114,
+              "rate": 0.43859649122807015,
               "interval95": [
-                0.32492131167469995,
-                0.5067008580617696
+                0.35098380974694854,
+                0.5302125014655409
               ]
             },
             "accuracy": {
-              "hits": 28,
-              "n": 45,
-              "rate": 0.6222222222222222,
+              "hits": 31,
+              "n": 50,
+              "rate": 0.62,
               "interval95": [
-                0.47629934480889535,
-                0.7489191532786209
+                0.4815044693099298,
+                0.7413721068980641
               ]
             }
           },
@@ -20123,11 +20293,11 @@
             "label": "%55–65",
             "coverage": {
               "hits": 22,
-              "n": 109,
-              "rate": 0.2018348623853211,
+              "n": 114,
+              "rate": 0.19298245614035087,
               "interval95": [
-                0.13723724101363852,
-                0.28673333966375725
+                0.1310389216153579,
+                0.2749426344470887
               ]
             },
             "accuracy": {
@@ -20144,11 +20314,11 @@
             "label": "%65+",
             "coverage": {
               "hits": 16,
-              "n": 109,
-              "rate": 0.14678899082568808,
+              "n": 114,
+              "rate": 0.14035087719298245,
               "interval95": [
-                0.09241910768700462,
-                0.22520758019237191
+                0.0882740658274536,
+                0.21587575698855527
               ]
             },
             "accuracy": {
