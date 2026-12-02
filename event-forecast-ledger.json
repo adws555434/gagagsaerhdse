@@ -900,6 +900,53 @@
         1,
         1
       ]
+    },
+    {
+      "id": "2026-12-04|galatasaray|caykurrizespor",
+      "home": "Galatasaray",
+      "away": "Çaykur Rizespor",
+      "kickoff": 1796403600000,
+      "savedAt": 1796248055976,
+      "version": "2026.11-super-lig-events-v1",
+      "dataSha256": "d447c71e336c1d366ea6bd4e721a64a2205d02ef933414260c283de6fd5b379b",
+      "market": false,
+      "result": {
+        "n": 100000000,
+        "outcomes": [
+          70587208,
+          19006651,
+          10406141
+        ],
+        "winner": 0,
+        "pick": {
+          "home": 2,
+          "away": 1,
+          "count": 10122929
+        },
+        "top": [
+          {
+            "home": 2,
+            "away": 1,
+            "count": 10122929
+          },
+          {
+            "home": 2,
+            "away": 0,
+            "count": 9822939
+          },
+          {
+            "home": 1,
+            "away": 1,
+            "count": 8618332
+          }
+        ],
+        "overflow": 0,
+        "maxScore": 0.00005113969877848512,
+        "maxOutcome": 0.00007475305898363427,
+        "tail": 2.19824158875781e-14,
+        "proposals": 118868161
+      },
+      "actual": null
     }
   ],
   "score": {
