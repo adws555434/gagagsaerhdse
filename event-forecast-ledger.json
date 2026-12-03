@@ -947,6 +947,53 @@
         "proposals": 118868161
       },
       "actual": null
+    },
+    {
+      "id": "2026-12-05|konyaspor|gaziantep",
+      "home": "Konyaspor",
+      "away": "Gaziantep",
+      "kickoff": 1796466600000,
+      "savedAt": 1796293887956,
+      "version": "2026.11-super-lig-events-v1",
+      "dataSha256": "8868e5cc16d0ba18179df90dc8793d5c7a044c89edb20600316e0677e361e2ec",
+      "market": false,
+      "result": {
+        "n": 100000000,
+        "outcomes": [
+          45416463,
+          30192111,
+          24391426
+        ],
+        "winner": 0,
+        "pick": {
+          "home": 1,
+          "away": 0,
+          "count": 11016719
+        },
+        "top": [
+          {
+            "home": 1,
+            "away": 1,
+            "count": 14437021
+          },
+          {
+            "home": 1,
+            "away": 0,
+            "count": 11016719
+          },
+          {
+            "home": 2,
+            "away": 1,
+            "count": 9624778
+          }
+        ],
+        "overflow": 0,
+        "maxScore": 0.000037951398997093655,
+        "maxOutcome": 0.000039168323983262976,
+        "tail": 1.4988010832439613e-14,
+        "proposals": 112140926
+      },
+      "actual": null
     }
   ],
   "score": {
