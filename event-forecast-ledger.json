@@ -1229,6 +1229,53 @@
         "proposals": 112058792
       },
       "actual": null
+    },
+    {
+      "id": "2026-12-06|trabzonspor|corum",
+      "home": "Trabzonspor",
+      "away": "Çorum",
+      "kickoff": 1796572800000,
+      "savedAt": 1796416783752,
+      "version": "2026.11-super-lig-events-v1",
+      "dataSha256": "ab532a370d786e97b3f77889c2a3fe6fd81fb3f485cb338472bd1fb56ec57da0",
+      "market": false,
+      "result": {
+        "n": 100000000,
+        "outcomes": [
+          63397339,
+          21497807,
+          15104854
+        ],
+        "winner": 0,
+        "pick": {
+          "home": 2,
+          "away": 1,
+          "count": 10141212
+        },
+        "top": [
+          {
+            "home": 2,
+            "away": 1,
+            "count": 10141212
+          },
+          {
+            "home": 1,
+            "away": 1,
+            "count": 9267861
+          },
+          {
+            "home": 2,
+            "away": 0,
+            "count": 8168925
+          }
+        ],
+        "overflow": 0,
+        "maxScore": 0.000031090994531593474,
+        "maxOutcome": 0.0000053298810126778395,
+        "tail": 1.7541523789077473e-14,
+        "proposals": 121715770
+      },
+      "actual": null
     }
   ],
   "score": {
