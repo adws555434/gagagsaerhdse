@@ -1279,6 +1279,53 @@
         "proposals": 121715770
       },
       "actual": null
+    },
+    {
+      "id": "2026-12-07|kasimpasa|goztepe",
+      "home": "Kasimpasa",
+      "away": "Göztepe",
+      "kickoff": 1796662800000,
+      "savedAt": 1796503141206,
+      "version": "2026.11-super-lig-events-v1",
+      "dataSha256": "40a4adb005d6e4084d54a6d34f470215d802c9e70f644f3d9cdd9b33bd5c3a03",
+      "market": false,
+      "result": {
+        "n": 100000000,
+        "outcomes": [
+          37646021,
+          29596936,
+          32757043
+        ],
+        "winner": 0,
+        "pick": {
+          "home": 2,
+          "away": 1,
+          "count": 8940636
+        },
+        "top": [
+          {
+            "home": 1,
+            "away": 1,
+            "count": 13967870
+          },
+          {
+            "home": 2,
+            "away": 1,
+            "count": 8940636
+          },
+          {
+            "home": 1,
+            "away": 2,
+            "count": 8213082
+          }
+        ],
+        "overflow": 0,
+        "maxScore": 0.00003383647093113673,
+        "maxOutcome": 0.00009688123741741217,
+        "tail": 1.9206858326015208e-14,
+        "proposals": 115290015
+      },
+      "actual": null
     }
   ],
   "score": {
