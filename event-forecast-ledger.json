@@ -946,7 +946,10 @@
         "tail": 2.19824158875781e-14,
         "proposals": 118868161
       },
-      "actual": null
+      "actual": [
+        3,
+        2
+      ]
     },
     {
       "id": "2026-12-05|konyaspor|gaziantep",
@@ -1279,8 +1282,8 @@
     }
   ],
   "score": {
-    "n": 18,
-    "winner": 13,
+    "n": 19,
+    "winner": 14,
     "score": 3,
     "globalScore": 1,
     "top3": 8
