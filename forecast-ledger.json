@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-07T14:47:37.116Z",
+  "checked": "2026-12-07T20:43:55.807Z",
   "source": "open-matchday / Mart Jürisoo / UEFA",
   "coverage": 7,
   "feeds": [
@@ -29012,6 +29012,156 @@
             "1–1",
             "1–0",
             "0–1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ESP_1_la-liga|2026-12-09|rayovallecano|athleticclub",
+      "scope": "ESP_1_la-liga",
+      "league": "La Liga",
+      "date": "2026-12-09",
+      "home": "Rayo Vallecano",
+      "away": "Athletic Club",
+      "savedAt": 1796676235807,
+      "kickoff": 1796842800000,
+      "model": "Poisson + Elo · dengeli rakip gücü · 2026.11-club-balance",
+      "probabilities": [
+        0.36729865914983906,
+        0.2592371608666456,
+        0.37346417998351394
+      ],
+      "scores": [
+        "1–1",
+        "0–1",
+        "1–0"
+      ],
+      "rates": [
+        1.3338041623185393,
+        1.3471404187790668
+      ],
+      "candidates": [
+        {
+          "probabilities": [
+            0.36729865914983906,
+            0.2592371608666456,
+            0.37346417998351394
+          ],
+          "scores": [
+            "1–1",
+            "0–1",
+            "1–0"
+          ]
+        },
+        {
+          "probabilities": [
+            0.37297386377602865,
+            0.2583861524849706,
+            0.3686399837390008
+          ],
+          "scores": [
+            "1–1",
+            "1–0",
+            "0–1"
+          ]
+        },
+        {
+          "probabilities": [
+            0.3786378027439206,
+            0.25750492386224644,
+            0.3638572733938332
+          ],
+          "scores": [
+            "1–1",
+            "1–0",
+            "0–1"
+          ]
+        },
+        {
+          "probabilities": [
+            0.38617092567930017,
+            0.2562841530507277,
+            0.35754492126997195
+          ],
+          "scores": [
+            "1–1",
+            "1–0",
+            "0–1"
+          ]
+        }
+      ],
+      "learningVersion": "2026.11-shots-v1",
+      "modelVersion": "2026.11-club-balance",
+      "engineVersion": "2026.11-phase-0",
+      "dataSha256": "9958aa4cbc0ef40ca144b6be1d01d6bdd9ee41eba0547e8072fc05de7fe39780",
+      "simulationCount": 0,
+      "consistentScore": "0–1",
+      "actual": null,
+      "measurementVersion": "2026.11-phase-1",
+      "comparison": {
+        "release": {
+          "probabilities": [
+            0.36729865914983906,
+            0.2592371608666456,
+            0.37346417998351394
+          ],
+          "consistentScore": "0–1",
+          "scores": [
+            "1–1",
+            "0–1",
+            "1–0"
+          ]
+        },
+        "frequency": {
+          "probabilities": [
+            0.41333333333333333,
+            0.24666666666666667,
+            0.34
+          ],
+          "consistentScore": "2–1",
+          "scores": [
+            "1–1",
+            "2–1",
+            "0–0"
+          ]
+        },
+        "elo": {
+          "probabilities": [
+            0.43591533859379206,
+            0.24119403961484806,
+            0.32289062179135986
+          ],
+          "consistentScore": "2–1",
+          "scores": [
+            "1–1",
+            "2–1",
+            "0–0"
+          ]
+        },
+        "poisson": {
+          "probabilities": [
+            0.3668871069312401,
+            0.25731614718638984,
+            0.37579674588237066
+          ],
+          "consistentScore": "0–1",
+          "scores": [
+            "1–1",
+            "0–1",
+            "1–0"
+          ]
+        },
+        "uncertainty": {
+          "probabilities": [
+            0.3685812967124383,
+            0.256835156770912,
+            0.3745835465166493
+          ],
+          "consistentScore": "0–1",
+          "scores": [
+            "1–1",
+            "0–1",
+            "1–0"
           ]
         }
       }
