@@ -1146,7 +1146,10 @@
         "tail": 1.942890293094024e-14,
         "proposals": 107861868
       },
-      "actual": null
+      "actual": [
+        2,
+        2
+      ]
     },
     {
       "id": "2026-12-06|besiktas|samsunspor",
@@ -1193,7 +1196,10 @@
         "tail": 1.765254609153999e-14,
         "proposals": 116215468
       },
-      "actual": null
+      "actual": [
+        6,
+        2
+      ]
     },
     {
       "id": "2026-12-06|genclerbirligi|eyupspor",
@@ -1240,7 +1246,10 @@
         "tail": 1.9206858326015208e-14,
         "proposals": 112058792
       },
-      "actual": null
+      "actual": [
+        0,
+        0
+      ]
     },
     {
       "id": "2026-12-06|trabzonspor|corum",
@@ -1287,7 +1296,10 @@
         "tail": 1.7541523789077473e-14,
         "proposals": 121715770
       },
-      "actual": null
+      "actual": [
+        3,
+        0
+      ]
     },
     {
       "id": "2026-12-07|kasimpasa|goztepe",
@@ -1338,8 +1350,8 @@
     }
   ],
   "score": {
-    "n": 22,
-    "winner": 15,
+    "n": 26,
+    "winner": 18,
     "score": 3,
     "globalScore": 2,
     "top3": 10
