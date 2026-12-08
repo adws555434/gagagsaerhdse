@@ -1346,14 +1346,17 @@
         "tail": 1.9206858326015208e-14,
         "proposals": 115290015
       },
-      "actual": null
+      "actual": [
+        1,
+        1
+      ]
     }
   ],
   "score": {
-    "n": 26,
+    "n": 27,
     "winner": 18,
     "score": 3,
-    "globalScore": 2,
-    "top3": 10
+    "globalScore": 3,
+    "top3": 11
   }
 }
