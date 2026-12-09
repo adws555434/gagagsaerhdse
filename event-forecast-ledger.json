@@ -1350,6 +1350,53 @@
         1,
         1
       ]
+    },
+    {
+      "id": "2026-12-11|corum|amedspor",
+      "home": "Çorum",
+      "away": "Amedspor",
+      "kickoff": 1797008400000,
+      "savedAt": 1796849874145,
+      "version": "2026.11-super-lig-events-v1",
+      "dataSha256": "3929abeb3301cf222e29f653c51a4646d72dbb5f0b233a4be1f5d7bbf53c10d5",
+      "market": false,
+      "result": {
+        "n": 100000000,
+        "outcomes": [
+          30013735,
+          24874326,
+          45111939
+        ],
+        "winner": 2,
+        "pick": {
+          "home": 1,
+          "away": 2,
+          "count": 8703009
+        },
+        "top": [
+          {
+            "home": 1,
+            "away": 1,
+            "count": 9667504
+          },
+          {
+            "home": 1,
+            "away": 2,
+            "count": 8703009
+          },
+          {
+            "home": 2,
+            "away": 2,
+            "count": 7817029
+          }
+        ],
+        "overflow": 0,
+        "maxScore": 0.00002100690789318821,
+        "maxOutcome": 0.00002429612060594888,
+        "tail": 1.7985612998927536e-14,
+        "proposals": 127333207
+      },
+      "actual": null
     }
   ],
   "score": {
