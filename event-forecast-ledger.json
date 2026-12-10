@@ -1397,6 +1397,100 @@
         "proposals": 127333207
       },
       "actual": null
+    },
+    {
+      "id": "2026-12-12|erzurumspor|kasimpasa",
+      "home": "Erzurumspor",
+      "away": "Kasimpasa",
+      "kickoff": 1797071400000,
+      "savedAt": 1796916642386,
+      "version": "2026.11-super-lig-events-v1",
+      "dataSha256": "d068739cfb1972a3a925684fb51d6c1d72fbbaab8f0f178e45de75b3c4fb582e",
+      "market": false,
+      "result": {
+        "n": 100000000,
+        "outcomes": [
+          33413458,
+          30447922,
+          36138620
+        ],
+        "winner": 2,
+        "pick": {
+          "home": 0,
+          "away": 1,
+          "count": 8716653
+        },
+        "top": [
+          {
+            "home": 1,
+            "away": 1,
+            "count": 14463451
+          },
+          {
+            "home": 0,
+            "away": 1,
+            "count": 8716653
+          },
+          {
+            "home": 1,
+            "away": 2,
+            "count": 8593153
+          }
+        ],
+        "overflow": 0,
+        "maxScore": 0.00004346893971978599,
+        "maxOutcome": 0.00004848666194734452,
+        "tail": 1.8984813721090177e-14,
+        "proposals": 113641886
+      },
+      "actual": null
+    },
+    {
+      "id": "2026-12-12|alanyaspor|samsunspor",
+      "home": "Alanyaspor",
+      "away": "Samsunspor",
+      "kickoff": 1797080400000,
+      "savedAt": 1796916651002,
+      "version": "2026.11-super-lig-events-v1",
+      "dataSha256": "eb1e037f27142702ad98d38dfae26c05e83bda14eb94edcdccf47d506051a995",
+      "market": false,
+      "result": {
+        "n": 100000000,
+        "outcomes": [
+          43207350,
+          29369380,
+          27423270
+        ],
+        "winner": 0,
+        "pick": {
+          "home": 2,
+          "away": 1,
+          "count": 9595180
+        },
+        "top": [
+          {
+            "home": 1,
+            "away": 1,
+            "count": 13941092
+          },
+          {
+            "home": 2,
+            "away": 1,
+            "count": 9595180
+          },
+          {
+            "home": 1,
+            "away": 0,
+            "count": 9089855
+          }
+        ],
+        "overflow": 0,
+        "maxScore": 0.00005539994704860385,
+        "maxOutcome": 0.00001960147554253,
+        "tail": 1.9539925233402755e-14,
+        "proposals": 114554305
+      },
+      "actual": null
     }
   ],
   "score": {
