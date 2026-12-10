@@ -1491,6 +1491,53 @@
         "proposals": 114554305
       },
       "actual": null
+    },
+    {
+      "id": "2026-12-12|eyupspor|galatasaray",
+      "home": "Eyüpspor",
+      "away": "Galatasaray",
+      "kickoff": 1797091200000,
+      "savedAt": 1796936341767,
+      "version": "2026.11-super-lig-events-v1",
+      "dataSha256": "2ef979e3b95169b91ac343a482ed1f523e627a49795b73ad9c0a87e688098dad",
+      "market": false,
+      "result": {
+        "n": 100000000,
+        "outcomes": [
+          11062209,
+          21079057,
+          67858734
+        ],
+        "winner": 2,
+        "pick": {
+          "home": 0,
+          "away": 2,
+          "count": 11139166
+        },
+        "top": [
+          {
+            "home": 0,
+            "away": 2,
+            "count": 11139166
+          },
+          {
+            "home": 1,
+            "away": 2,
+            "count": 10415476
+          },
+          {
+            "home": 1,
+            "away": 1,
+            "count": 9956639
+          }
+        ],
+        "overflow": 0,
+        "maxScore": 0.00003457151588798918,
+        "maxOutcome": 0.00003059564177243512,
+        "tail": 1.6986412276764895e-14,
+        "proposals": 115249347
+      },
+      "actual": null
     }
   ],
   "score": {
