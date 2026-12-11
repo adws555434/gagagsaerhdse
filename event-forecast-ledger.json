@@ -1538,6 +1538,147 @@
         "proposals": 115249347
       },
       "actual": null
+    },
+    {
+      "id": "2026-12-13|kocaelispor|genclerbirligi",
+      "home": "Kocaelispor",
+      "away": "Gençlerbirligi",
+      "kickoff": 1797157800000,
+      "savedAt": 1797002533427,
+      "version": "2026.11-super-lig-events-v1",
+      "dataSha256": "dde6a12abde1436bb2e27d453be1b2d76c8b2cb120013a0e340ab5b69cddddf9",
+      "market": false,
+      "result": {
+        "n": 100000000,
+        "outcomes": [
+          45383592,
+          33073726,
+          21542682
+        ],
+        "winner": 0,
+        "pick": {
+          "home": 1,
+          "away": 0,
+          "count": 15119964
+        },
+        "top": [
+          {
+            "home": 1,
+            "away": 0,
+            "count": 15119964
+          },
+          {
+            "home": 1,
+            "away": 1,
+            "count": 14903871
+          },
+          {
+            "home": 0,
+            "away": 0,
+            "count": 13994871
+          }
+        ],
+        "overflow": 0,
+        "maxScore": 0.00007356978275980391,
+        "maxOutcome": 0.00009618232774599722,
+        "tail": 1.587618925213974e-14,
+        "proposals": 107942266
+      },
+      "actual": null
+    },
+    {
+      "id": "2026-12-13|goztepe|konyaspor",
+      "home": "Göztepe",
+      "away": "Konyaspor",
+      "kickoff": 1797166800000,
+      "savedAt": 1797002539890,
+      "version": "2026.11-super-lig-events-v1",
+      "dataSha256": "81881fa0f4cfd1757e6b14e6962c437a5af8937e8f5d33415d6c25f98a0b1d2a",
+      "market": false,
+      "result": {
+        "n": 100000000,
+        "outcomes": [
+          49178429,
+          29249525,
+          21572046
+        ],
+        "winner": 0,
+        "pick": {
+          "home": 1,
+          "away": 0,
+          "count": 11401811
+        },
+        "top": [
+          {
+            "home": 1,
+            "away": 1,
+            "count": 13982041
+          },
+          {
+            "home": 1,
+            "away": 0,
+            "count": 11401811
+          },
+          {
+            "home": 2,
+            "away": 1,
+            "count": 9943567
+          }
+        ],
+        "overflow": 0,
+        "maxScore": 0.00004537539058224738,
+        "maxOutcome": 0.00008166508770768299,
+        "tail": 1.6431300764452317e-14,
+        "proposals": 112212134
+      },
+      "actual": null
+    },
+    {
+      "id": "2026-12-13|caykurrizespor|basaksehir",
+      "home": "Çaykur Rizespor",
+      "away": "Istanbul Basaksehir",
+      "kickoff": 1797166800000,
+      "savedAt": 1797002547714,
+      "version": "2026.11-super-lig-events-v1",
+      "dataSha256": "c20a8d2b298c756d8faf3b626b50ef3841d5005483906ea954578ab11d6fa039",
+      "market": false,
+      "result": {
+        "n": 100000000,
+        "outcomes": [
+          31794039,
+          27831944,
+          40374017
+        ],
+        "winner": 2,
+        "pick": {
+          "home": 1,
+          "away": 2,
+          "count": 9220583
+        },
+        "top": [
+          {
+            "home": 1,
+            "away": 1,
+            "count": 12550544
+          },
+          {
+            "home": 1,
+            "away": 2,
+            "count": 9220583
+          },
+          {
+            "home": 2,
+            "away": 1,
+            "count": 7997659
+          }
+        ],
+        "overflow": 0,
+        "maxScore": 0.00007947152893801601,
+        "maxOutcome": 0.00006950072236933114,
+        "tail": 2.0095036745715333e-14,
+        "proposals": 119114288
+      },
+      "actual": null
     }
   ],
   "score": {
