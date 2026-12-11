@@ -1679,6 +1679,53 @@
         "proposals": 119114288
       },
       "actual": null
+    },
+    {
+      "id": "2026-12-13|fenerbahce|trabzonspor",
+      "home": "Fenerbahçe",
+      "away": "Trabzonspor",
+      "kickoff": 1797177600000,
+      "savedAt": 1797022579380,
+      "version": "2026.11-super-lig-events-v1",
+      "dataSha256": "a332c66f8ad9b4b099f5f11c46a85f77f622f172e2e6e09aa7fac09a23a17658",
+      "market": false,
+      "result": {
+        "n": 100000000,
+        "outcomes": [
+          52100601,
+          25693999,
+          22205400
+        ],
+        "winner": 0,
+        "pick": {
+          "home": 2,
+          "away": 1,
+          "count": 10212826
+        },
+        "top": [
+          {
+            "home": 1,
+            "away": 1,
+            "count": 11521257
+          },
+          {
+            "home": 2,
+            "away": 1,
+            "count": 10212826
+          },
+          {
+            "home": 2,
+            "away": 0,
+            "count": 7300201
+          }
+        ],
+        "overflow": 0,
+        "maxScore": 0.00004973371888832359,
+        "maxOutcome": 0.00003173741869588742,
+        "tail": 1.687538997430238e-14,
+        "proposals": 119541828
+      },
+      "actual": null
     }
   ],
   "score": {
