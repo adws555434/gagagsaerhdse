@@ -1732,6 +1732,53 @@
         "proposals": 119541828
       },
       "actual": null
+    },
+    {
+      "id": "2026-12-14|gaziantep|besiktas",
+      "home": "Gaziantep",
+      "away": "Besiktas",
+      "kickoff": 1797267600000,
+      "savedAt": 1797108707762,
+      "version": "2026.11-super-lig-events-v1",
+      "dataSha256": "0e0e6c4d804d196159b0ad5f0362258cf39668b01fbcd447c8166a32ea2f4aec",
+      "market": false,
+      "result": {
+        "n": 100000000,
+        "outcomes": [
+          20742108,
+          27060576,
+          52197316
+        ],
+        "winner": 2,
+        "pick": {
+          "home": 1,
+          "away": 2,
+          "count": 10359639
+        },
+        "top": [
+          {
+            "home": 1,
+            "away": 1,
+            "count": 12777031
+          },
+          {
+            "home": 1,
+            "away": 2,
+            "count": 10359639
+          },
+          {
+            "home": 0,
+            "away": 1,
+            "count": 9449936
+          }
+        ],
+        "overflow": 0,
+        "maxScore": 0.000044042661636857494,
+        "maxOutcome": 0.00001482414028175505,
+        "tail": 2.020605904817785e-14,
+        "proposals": 115314968
+      },
+      "actual": null
     }
   ],
   "score": {
