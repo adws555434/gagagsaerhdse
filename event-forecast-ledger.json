@@ -1396,7 +1396,10 @@
         "tail": 1.7985612998927536e-14,
         "proposals": 127333207
       },
-      "actual": null
+      "actual": [
+        0,
+        4
+      ]
     },
     {
       "id": "2026-12-12|erzurumspor|kasimpasa",
@@ -1443,7 +1446,10 @@
         "tail": 1.8984813721090177e-14,
         "proposals": 113641886
       },
-      "actual": null
+      "actual": [
+        0,
+        1
+      ]
     },
     {
       "id": "2026-12-12|alanyaspor|samsunspor",
@@ -1729,10 +1735,10 @@
     }
   ],
   "score": {
-    "n": 27,
-    "winner": 18,
-    "score": 3,
+    "n": 29,
+    "winner": 20,
+    "score": 4,
     "globalScore": 3,
-    "top3": 11
+    "top3": 12
   }
 }
