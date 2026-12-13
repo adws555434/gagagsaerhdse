@@ -1496,7 +1496,10 @@
         "tail": 1.9539925233402755e-14,
         "proposals": 114554305
       },
-      "actual": null
+      "actual": [
+        1,
+        2
+      ]
     },
     {
       "id": "2026-12-12|eyupspor|galatasaray",
@@ -1543,7 +1546,10 @@
         "tail": 1.6986412276764895e-14,
         "proposals": 115249347
       },
-      "actual": null
+      "actual": [
+        0,
+        4
+      ]
     },
     {
       "id": "2026-12-13|kocaelispor|genclerbirligi",
@@ -1782,8 +1788,8 @@
     }
   ],
   "score": {
-    "n": 29,
-    "winner": 20,
+    "n": 31,
+    "winner": 21,
     "score": 4,
     "globalScore": 3,
     "top3": 12
