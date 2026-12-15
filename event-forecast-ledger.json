@@ -1746,7 +1746,10 @@
         "tail": 1.687538997430238e-14,
         "proposals": 119541828
       },
-      "actual": null
+      "actual": [
+        3,
+        1
+      ]
     },
     {
       "id": "2026-12-14|gaziantep|besiktas",
@@ -1793,12 +1796,15 @@
         "tail": 2.020605904817785e-14,
         "proposals": 115314968
       },
-      "actual": null
+      "actual": [
+        1,
+        3
+      ]
     }
   ],
   "score": {
-    "n": 34,
-    "winner": 23,
+    "n": 36,
+    "winner": 25,
     "score": 4,
     "globalScore": 3,
     "top3": 12
