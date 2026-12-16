@@ -1800,6 +1800,100 @@
         1,
         3
       ]
+    },
+    {
+      "id": "2026-12-18|amedspor|goztepe",
+      "home": "Amedspor",
+      "away": "Göztepe",
+      "kickoff": 1797613200000,
+      "savedAt": 1797445871376,
+      "version": "2026.11-super-lig-events-v1",
+      "dataSha256": "4272114f203ae9018a46f8106e759d7ec9c0a070fbe692cbd3f4fc42b02d277b",
+      "market": false,
+      "result": {
+        "n": 100000000,
+        "outcomes": [
+          52199467,
+          25707616,
+          22092917
+        ],
+        "winner": 0,
+        "pick": {
+          "home": 2,
+          "away": 1,
+          "count": 10110735
+        },
+        "top": [
+          {
+            "home": 1,
+            "away": 1,
+            "count": 11562742
+          },
+          {
+            "home": 2,
+            "away": 1,
+            "count": 10110735
+          },
+          {
+            "home": 1,
+            "away": 0,
+            "count": 7367694
+          }
+        ],
+        "overflow": 0,
+        "maxScore": 0.000030114319038161697,
+        "maxOutcome": 0.00003094436194861494,
+        "tail": 1.8096635301390052e-14,
+        "proposals": 119241047
+      },
+      "actual": null
+    },
+    {
+      "id": "2026-12-18|kasimpasa|fenerbahce",
+      "home": "Kasimpasa",
+      "away": "Fenerbahçe",
+      "kickoff": 1797613200000,
+      "savedAt": 1797445879187,
+      "version": "2026.11-super-lig-events-v1",
+      "dataSha256": "c4329d2e8709a087d745b605e2090594a69104254e1f4cd8af89a4a4e8d2c12e",
+      "market": false,
+      "result": {
+        "n": 100000000,
+        "outcomes": [
+          20978424,
+          25233111,
+          53788465
+        ],
+        "winner": 2,
+        "pick": {
+          "home": 1,
+          "away": 2,
+          "count": 10296194
+        },
+        "top": [
+          {
+            "home": 1,
+            "away": 1,
+            "count": 11311817
+          },
+          {
+            "home": 1,
+            "away": 2,
+            "count": 10296194
+          },
+          {
+            "home": 0,
+            "away": 2,
+            "count": 7536078
+          }
+        ],
+        "overflow": 0,
+        "maxScore": 0.000040898101087705196,
+        "maxOutcome": 0.00008026944171557471,
+        "tail": 1.4654943925052066e-14,
+        "proposals": 119584554
+      },
+      "actual": null
     }
   ],
   "score": {
