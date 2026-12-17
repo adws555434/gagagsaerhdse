@@ -1988,6 +1988,53 @@
         "proposals": 114211027
       },
       "actual": null
+    },
+    {
+      "id": "2026-12-19|galatasaray|alanyaspor",
+      "home": "Galatasaray",
+      "away": "Alanyaspor",
+      "kickoff": 1797696000000,
+      "savedAt": 1797549364542,
+      "version": "2026.11-super-lig-events-v1",
+      "dataSha256": "af12c99ded86b402ad4d07bb1973020364cb1de6d10e5c71e2c530f0c94186bc",
+      "market": false,
+      "result": {
+        "n": 100000000,
+        "outcomes": [
+          71649489,
+          19115493,
+          9235018
+        ],
+        "winner": 0,
+        "pick": {
+          "home": 2,
+          "away": 0,
+          "count": 11371195
+        },
+        "top": [
+          {
+            "home": 2,
+            "away": 0,
+            "count": 11371195
+          },
+          {
+            "home": 2,
+            "away": 1,
+            "count": 10154042
+          },
+          {
+            "home": 1,
+            "away": 0,
+            "count": 9376178
+          }
+        ],
+        "overflow": 0,
+        "maxScore": 0.00003979574009703446,
+        "maxOutcome": 0.00012406859785685231,
+        "tail": 2.0650148258027912e-14,
+        "proposals": 115667047
+      },
+      "actual": null
     }
   ],
   "score": {
