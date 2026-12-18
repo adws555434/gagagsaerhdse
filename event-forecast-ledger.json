@@ -2129,6 +2129,53 @@
         "proposals": 115557903
       },
       "actual": null
+    },
+    {
+      "id": "2026-12-20|besiktas|caykurrizespor",
+      "home": "Besiktas",
+      "away": "Çaykur Rizespor",
+      "kickoff": 1797782400000,
+      "savedAt": 1797635664438,
+      "version": "2026.11-super-lig-events-v1",
+      "dataSha256": "98536a68ceecdbcdc466a958ccf78139f8e6f7777491e0028e01a32428163342",
+      "market": false,
+      "result": {
+        "n": 100000000,
+        "outcomes": [
+          60099272,
+          23599674,
+          16301054
+        ],
+        "winner": 0,
+        "pick": {
+          "home": 2,
+          "away": 1,
+          "count": 10540117
+        },
+        "top": [
+          {
+            "home": 1,
+            "away": 1,
+            "count": 10797223
+          },
+          {
+            "home": 2,
+            "away": 1,
+            "count": 10540117
+          },
+          {
+            "home": 2,
+            "away": 0,
+            "count": 8894148
+          }
+        ],
+        "overflow": 0,
+        "maxScore": 0.00005014699370534115,
+        "maxOutcome": 0.000025994792139910627,
+        "tail": 1.6653345369377348e-14,
+        "proposals": 118149889
+      },
+      "actual": null
     }
   ],
   "score": {
