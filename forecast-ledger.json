@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-19T17:51:17.422Z",
+  "checked": "2026-12-19T22:30:18.875Z",
   "source": "open-matchday / Mart Jürisoo / UEFA",
   "coverage": 7,
   "feeds": [
@@ -44880,6 +44880,306 @@
             "1–0",
             "2–0",
             "1–1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ENG_1_premier-league|2026-12-21|chelsea|astonvilla",
+      "scope": "ENG_1_premier-league",
+      "league": "Premier League",
+      "date": "2026-12-21",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "savedAt": 1797719418875,
+      "kickoff": 1797883200000,
+      "model": "Poisson + Elo · dengeli rakip gücü · 2026.11-club-balance",
+      "probabilities": [
+        0.4189818812179044,
+        0.19513757091197634,
+        0.3858805478701205
+      ],
+      "scores": [
+        "2–2",
+        "2–1",
+        "1–2"
+      ],
+      "rates": [
+        2.2717324349372086,
+        2.181503236084255
+      ],
+      "candidates": [
+        {
+          "probabilities": [
+            0.4189818812179044,
+            0.19513757091197634,
+            0.3858805478701205
+          ],
+          "scores": [
+            "2–2",
+            "2–1",
+            "1–2"
+          ]
+        },
+        {
+          "probabilities": [
+            0.4274533786260401,
+            0.19947238764734096,
+            0.3730742337266192
+          ],
+          "scores": [
+            "2–2",
+            "2–1",
+            "1–2"
+          ]
+        },
+        {
+          "probabilities": [
+            0.43627449916140115,
+            0.20399053150749286,
+            0.35973496933110616
+          ],
+          "scores": [
+            "2–1",
+            "2–2",
+            "1–1"
+          ]
+        },
+        {
+          "probabilities": [
+            0.4486282821704682,
+            0.2103281963856598,
+            0.3410435214438726
+          ],
+          "scores": [
+            "2–1",
+            "1–1",
+            "2–2"
+          ]
+        }
+      ],
+      "learningVersion": "2026.11-shots-v1",
+      "modelVersion": "2026.11-club-balance",
+      "engineVersion": "2026.11-phase-0",
+      "dataSha256": "75b671c595fd2bf639c4370906288271c82ea2094fb0462695a3352d897810ff",
+      "simulationCount": 0,
+      "consistentScore": "2–1",
+      "actual": null,
+      "measurementVersion": "2026.11-phase-1",
+      "comparison": {
+        "release": {
+          "probabilities": [
+            0.4189818812179044,
+            0.19513757091197634,
+            0.3858805478701205
+          ],
+          "consistentScore": "2–1",
+          "scores": [
+            "2–2",
+            "2–1",
+            "1–2"
+          ]
+        },
+        "frequency": {
+          "probabilities": [
+            0.42,
+            0.3,
+            0.28
+          ],
+          "consistentScore": "2–0",
+          "scores": [
+            "1–1",
+            "2–0",
+            "2–1"
+          ]
+        },
+        "elo": {
+          "probabilities": [
+            0.4024428037676204,
+            0.29410087317371836,
+            0.3034563230586612
+          ],
+          "consistentScore": "2–0",
+          "scores": [
+            "1–1",
+            "2–0",
+            "0–1"
+          ]
+        },
+        "poisson": {
+          "probabilities": [
+            0.33779314128169585,
+            0.18592660541695133,
+            0.4762802533013523
+          ],
+          "consistentScore": "1–2",
+          "scores": [
+            "2–2",
+            "1–2",
+            "2–3"
+          ]
+        },
+        "uncertainty": {
+          "probabilities": [
+            0.4207145929843608,
+            0.19040461431631325,
+            0.38888079269932674
+          ],
+          "consistentScore": "2–1",
+          "scores": [
+            "2–2",
+            "2–1",
+            "1–2"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ESP_1_la-liga|2026-12-21|athleticclub|realbetis",
+      "scope": "ESP_1_la-liga",
+      "league": "La Liga",
+      "date": "2026-12-21",
+      "home": "Athletic Club",
+      "away": "Real Betis",
+      "savedAt": 1797719418875,
+      "kickoff": 1797883200000,
+      "model": "Poisson + Elo · dengeli rakip gücü · 2026.11-club-balance",
+      "probabilities": [
+        0.4333007355716755,
+        0.2439859009084998,
+        0.32271336351982494
+      ],
+      "scores": [
+        "1–1",
+        "2–1",
+        "1–0"
+      ],
+      "rates": [
+        1.5920517143656752,
+        1.3424710158214817
+      ],
+      "candidates": [
+        {
+          "probabilities": [
+            0.4333007355716755,
+            0.2439859009084998,
+            0.32271336351982494
+          ],
+          "scores": [
+            "1–1",
+            "2–1",
+            "1–0"
+          ]
+        },
+        {
+          "probabilities": [
+            0.4345715800423143,
+            0.24244598973022902,
+            0.3229824302274572
+          ],
+          "scores": [
+            "1–1",
+            "2–1",
+            "1–0"
+          ]
+        },
+        {
+          "probabilities": [
+            0.43582466514937207,
+            0.24093414304682922,
+            0.3232411918037989
+          ],
+          "scores": [
+            "1–1",
+            "2–1",
+            "1–0"
+          ]
+        },
+        {
+          "probabilities": [
+            0.4374686543062429,
+            0.23896057978325091,
+            0.3235707659105068
+          ],
+          "scores": [
+            "1–1",
+            "2–1",
+            "1–0"
+          ]
+        }
+      ],
+      "learningVersion": "2026.11-shots-v1",
+      "modelVersion": "2026.11-club-balance",
+      "engineVersion": "2026.11-phase-0",
+      "dataSha256": "f5111f9635dfbaa4510b873879bcad66c873008b1d5c6ca05a57f53d42db2955",
+      "simulationCount": 0,
+      "consistentScore": "2–1",
+      "actual": null,
+      "measurementVersion": "2026.11-phase-1",
+      "comparison": {
+        "release": {
+          "probabilities": [
+            0.4333007355716755,
+            0.2439859009084998,
+            0.32271336351982494
+          ],
+          "consistentScore": "2–1",
+          "scores": [
+            "1–1",
+            "2–1",
+            "1–0"
+          ]
+        },
+        "frequency": {
+          "probabilities": [
+            0.4074074074074074,
+            0.2654320987654321,
+            0.3271604938271605
+          ],
+          "consistentScore": "2–1",
+          "scores": [
+            "1–1",
+            "2–1",
+            "0–0"
+          ]
+        },
+        "elo": {
+          "probabilities": [
+            0.4015932876135973,
+            0.2632721507912194,
+            0.33513456159518323
+          ],
+          "consistentScore": "2–1",
+          "scores": [
+            "1–1",
+            "0–0",
+            "2–1"
+          ]
+        },
+        "poisson": {
+          "probabilities": [
+            0.4696188581685298,
+            0.23838974971992985,
+            0.2919913921115403
+          ],
+          "consistentScore": "2–1",
+          "scores": [
+            "1–1",
+            "2–1",
+            "1–0"
+          ]
+        },
+        "uncertainty": {
+          "probabilities": [
+            0.4331013640826158,
+            0.2416311663138249,
+            0.32526746960355996
+          ],
+          "consistentScore": "2–1",
+          "scores": [
+            "1–1",
+            "2–1",
+            "1–0"
           ]
         }
       }
