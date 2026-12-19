@@ -2182,6 +2182,53 @@
         "proposals": 118149889
       },
       "actual": null
+    },
+    {
+      "id": "2026-12-21|trabzonspor|kocaelispor",
+      "home": "Trabzonspor",
+      "away": "Kocaelispor",
+      "kickoff": 1797872400000,
+      "savedAt": 1797703132003,
+      "version": "2026.11-super-lig-events-v1",
+      "dataSha256": "df1bbc8526959f787c7457499f63d74b4805fb3c325e2558cb2757bca9c071dc",
+      "market": false,
+      "result": {
+        "n": 100000000,
+        "outcomes": [
+          53634062,
+          29106204,
+          17259734
+        ],
+        "winner": 0,
+        "pick": {
+          "home": 1,
+          "away": 0,
+          "count": 14035040
+        },
+        "top": [
+          {
+            "home": 1,
+            "away": 0,
+            "count": 14035040
+          },
+          {
+            "home": 1,
+            "away": 1,
+            "count": 13681053
+          },
+          {
+            "home": 2,
+            "away": 0,
+            "count": 10916794
+          }
+        ],
+        "overflow": 0,
+        "maxScore": 0.00005170889613199947,
+        "maxOutcome": 0.00006565224491850152,
+        "tail": 1.5432100042289676e-14,
+        "proposals": 109883006
+      },
+      "actual": null
     }
   ],
   "score": {
