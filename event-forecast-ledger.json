@@ -1846,7 +1846,10 @@
         "tail": 1.8096635301390052e-14,
         "proposals": 119241047
       },
-      "actual": null
+      "actual": [
+        3,
+        0
+      ]
     },
     {
       "id": "2026-12-18|kasimpasa|fenerbahce",
@@ -1893,7 +1896,10 @@
         "tail": 1.4654943925052066e-14,
         "proposals": 119584554
       },
-      "actual": null
+      "actual": [
+        0,
+        0
+      ]
     },
     {
       "id": "2026-12-19|konyaspor|eyupspor",
@@ -2179,8 +2185,8 @@
     }
   ],
   "score": {
-    "n": 36,
-    "winner": 25,
+    "n": 38,
+    "winner": 26,
     "score": 4,
     "globalScore": 3,
     "top3": 12
