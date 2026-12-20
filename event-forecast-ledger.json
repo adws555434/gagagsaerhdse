@@ -1946,7 +1946,10 @@
         "tail": 1.6209256159527285e-14,
         "proposals": 111198953
       },
-      "actual": null
+      "actual": [
+        1,
+        0
+      ]
     },
     {
       "id": "2026-12-19|basaksehir|erzurumspor",
@@ -1993,7 +1996,10 @@
         "tail": 1.6986412276764895e-14,
         "proposals": 114211027
       },
-      "actual": null
+      "actual": [
+        1,
+        1
+      ]
     },
     {
       "id": "2026-12-19|galatasaray|alanyaspor",
@@ -2040,7 +2046,10 @@
         "tail": 2.0650148258027912e-14,
         "proposals": 115667047
       },
-      "actual": null
+      "actual": [
+        1,
+        1
+      ]
     },
     {
       "id": "2026-12-20|genclerbirligi|corum",
@@ -2232,10 +2241,10 @@
     }
   ],
   "score": {
-    "n": 38,
-    "winner": 26,
-    "score": 4,
-    "globalScore": 3,
-    "top3": 12
+    "n": 41,
+    "winner": 27,
+    "score": 5,
+    "globalScore": 4,
+    "top3": 14
   }
 }
