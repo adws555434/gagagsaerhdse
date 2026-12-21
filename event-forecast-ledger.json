@@ -2096,7 +2096,10 @@
         "tail": 1.7985612998927536e-14,
         "proposals": 117960908
       },
-      "actual": null
+      "actual": [
+        2,
+        1
+      ]
     },
     {
       "id": "2026-12-20|samsunspor|gaziantep",
@@ -2143,7 +2146,10 @@
         "tail": 2.042810365310288e-14,
         "proposals": 115557903
       },
-      "actual": null
+      "actual": [
+        1,
+        1
+      ]
     },
     {
       "id": "2026-12-20|besiktas|caykurrizespor",
@@ -2190,7 +2196,10 @@
         "tail": 1.6653345369377348e-14,
         "proposals": 118149889
       },
-      "actual": null
+      "actual": [
+        3,
+        0
+      ]
     },
     {
       "id": "2026-12-21|trabzonspor|kocaelispor",
@@ -2241,10 +2250,10 @@
     }
   ],
   "score": {
-    "n": 41,
-    "winner": 27,
-    "score": 5,
-    "globalScore": 4,
-    "top3": 14
+    "n": 44,
+    "winner": 29,
+    "score": 6,
+    "globalScore": 5,
+    "top3": 16
   }
 }
