@@ -1,22 +1,22 @@
 {
-  "checked": "2026-12-26T22:59:18.852Z",
+  "checked": "2026-12-27T07:44:30.504Z",
   "source": "open-matchday / Mart Jürisoo / UEFA",
   "coverage": 7,
   "feeds": [
     {
       "scope": "TUR_1_super-lig",
-      "results": "live",
-      "fixtures": "live"
+      "results": "mirror",
+      "fixtures": "mirror"
     },
     {
       "scope": "ENG_1_premier-league",
-      "results": "live",
-      "fixtures": "live"
+      "results": "mirror",
+      "fixtures": "mirror"
     },
     {
       "scope": "ESP_1_la-liga",
       "results": "live",
-      "fixtures": "live"
+      "fixtures": "mirror"
     },
     {
       "scope": "GER_1_bundesliga",
