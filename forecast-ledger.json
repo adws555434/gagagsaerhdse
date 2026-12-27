@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-27T18:34:47.246Z",
+  "checked": "2026-12-27T23:13:41.019Z",
   "source": "open-matchday / Mart Jürisoo / UEFA",
   "coverage": 7,
   "feeds": [
@@ -46880,6 +46880,456 @@
             "1–2",
             "1–1",
             "0–2"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ENG_1_premier-league|2026-12-29|hull|leeds",
+      "scope": "ENG_1_premier-league",
+      "league": "Premier League",
+      "date": "2026-12-29",
+      "home": "Hull",
+      "away": "Leeds",
+      "savedAt": 1798413221019,
+      "kickoff": 1798572600000,
+      "model": "Poisson + Elo · dengeli rakip gücü · 2026.11-club-balance",
+      "probabilities": [
+        0.40288977984862484,
+        0.3181587082843658,
+        0.27895151186700906
+      ],
+      "scores": [
+        "1–0",
+        "0–0",
+        "1–1"
+      ],
+      "rates": [
+        1.0508912165623405,
+        0.8199867466648196
+      ],
+      "candidates": [
+        {
+          "probabilities": [
+            0.40288977984862484,
+            0.3181587082843658,
+            0.27895151186700906
+          ],
+          "scores": [
+            "1–0",
+            "0–0",
+            "1–1"
+          ]
+        },
+        {
+          "probabilities": [
+            0.3942752291504732,
+            0.3079612114539167,
+            0.2977635593956106
+          ],
+          "scores": [
+            "1–0",
+            "0–0",
+            "1–1"
+          ]
+        },
+        {
+          "probabilities": [
+            0.38593575351498555,
+            0.298462943989999,
+            0.3156013024950163
+          ],
+          "scores": [
+            "1–0",
+            "1–1",
+            "0–0"
+          ]
+        },
+        {
+          "probabilities": [
+            0.3752295173636037,
+            0.2867487144988698,
+            0.3380217681375264
+          ],
+          "scores": [
+            "1–1",
+            "1–0",
+            "0–1"
+          ]
+        }
+      ],
+      "learningVersion": "2026.11-shots-v1",
+      "modelVersion": "2026.11-club-balance",
+      "engineVersion": "2026.11-phase-0",
+      "dataSha256": "63028f842e26fff751e0164c710141e8d72d92d21a8bb978f4b677184ad2ec3e",
+      "simulationCount": 0,
+      "consistentScore": "1–0",
+      "actual": null,
+      "measurementVersion": "2026.11-phase-1",
+      "comparison": {
+        "release": {
+          "probabilities": [
+            0.40288977984862484,
+            0.3181587082843658,
+            0.27895151186700906
+          ],
+          "consistentScore": "1–0",
+          "scores": [
+            "1–0",
+            "0–0",
+            "1–1"
+          ]
+        },
+        "frequency": {
+          "probabilities": [
+            0.4251497005988024,
+            0.2934131736526946,
+            0.281437125748503
+          ],
+          "consistentScore": "2–0",
+          "scores": [
+            "1–1",
+            "2–0",
+            "2–1"
+          ]
+        },
+        "elo": {
+          "probabilities": [
+            0.41559913878310006,
+            0.2855744008529589,
+            0.2988264603639411
+          ],
+          "consistentScore": "2–0",
+          "scores": [
+            "1–1",
+            "2–0",
+            "2–1"
+          ]
+        },
+        "poisson": {
+          "probabilities": [
+            0.46007060757557683,
+            0.3163151002115415,
+            0.2236142922128826
+          ],
+          "consistentScore": "1–0",
+          "scores": [
+            "1–0",
+            "0–0",
+            "1–1"
+          ]
+        },
+        "uncertainty": {
+          "probabilities": [
+            0.4020604731797709,
+            0.3178051990833709,
+            0.2801343277368584
+          ],
+          "consistentScore": "1–0",
+          "scores": [
+            "1–0",
+            "0–0",
+            "1–1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ENG_1_premier-league|2026-12-29|spurs|brighton",
+      "scope": "ENG_1_premier-league",
+      "league": "Premier League",
+      "date": "2026-12-29",
+      "home": "Spurs",
+      "away": "Brighton",
+      "savedAt": 1798413221019,
+      "kickoff": 1798572600000,
+      "model": "Poisson + Elo · dengeli rakip gücü · 2026.11-club-balance",
+      "probabilities": [
+        0.2503934318407946,
+        0.30714521645611403,
+        0.4424613517030917
+      ],
+      "scores": [
+        "0–1",
+        "0–0",
+        "1–1"
+      ],
+      "rates": [
+        0.7865524109132903,
+        1.150916815962063
+      ],
+      "candidates": [
+        {
+          "probabilities": [
+            0.2503934318407946,
+            0.30714521645611403,
+            0.4424613517030917
+          ],
+          "scores": [
+            "0–1",
+            "0–0",
+            "1–1"
+          ]
+        },
+        {
+          "probabilities": [
+            0.2711941792072226,
+            0.2999252144346841,
+            0.4288806063580933
+          ],
+          "scores": [
+            "0–1",
+            "1–1",
+            "0–0"
+          ]
+        },
+        {
+          "probabilities": [
+            0.2912585491509655,
+            0.2929000288332601,
+            0.41584142201577495
+          ],
+          "scores": [
+            "0–1",
+            "1–1",
+            "0–0"
+          ]
+        },
+        {
+          "probabilities": [
+            0.31693261196344935,
+            0.28381879826351697,
+            0.3992485897730338
+          ],
+          "scores": [
+            "1–1",
+            "0–1",
+            "1–0"
+          ]
+        }
+      ],
+      "learningVersion": "2026.11-shots-v1",
+      "modelVersion": "2026.11-club-balance",
+      "engineVersion": "2026.11-phase-0",
+      "dataSha256": "19cc57d5b109b2d77f86e5cfb3f11f83c830bec5c3c1fdda455a31b6c8ecdf1d",
+      "simulationCount": 0,
+      "consistentScore": "0–1",
+      "actual": null,
+      "measurementVersion": "2026.11-phase-1",
+      "comparison": {
+        "release": {
+          "probabilities": [
+            0.2503934318407946,
+            0.30714521645611403,
+            0.4424613517030917
+          ],
+          "consistentScore": "0–1",
+          "scores": [
+            "0–1",
+            "0–0",
+            "1–1"
+          ]
+        },
+        "frequency": {
+          "probabilities": [
+            0.4251497005988024,
+            0.2934131736526946,
+            0.281437125748503
+          ],
+          "consistentScore": "2–0",
+          "scores": [
+            "1–1",
+            "2–0",
+            "2–1"
+          ]
+        },
+        "elo": {
+          "probabilities": [
+            0.36137724172524627,
+            0.29326247022186985,
+            0.34536028805288393
+          ],
+          "consistentScore": "2–0",
+          "scores": [
+            "1–1",
+            "0–1",
+            "2–2"
+          ]
+        },
+        "poisson": {
+          "probabilities": [
+            0.23085489592677427,
+            0.3202463308752452,
+            0.4488987731979804
+          ],
+          "consistentScore": "0–1",
+          "scores": [
+            "0–1",
+            "0–0",
+            "1–1"
+          ]
+        },
+        "uncertainty": {
+          "probabilities": [
+            0.2520793700879901,
+            0.30694760383113867,
+            0.4409730260808715
+          ],
+          "consistentScore": "0–1",
+          "scores": [
+            "0–1",
+            "0–0",
+            "1–1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ENG_1_premier-league|2026-12-29|everton|mancity",
+      "scope": "ENG_1_premier-league",
+      "league": "Premier League",
+      "date": "2026-12-29",
+      "home": "Everton",
+      "away": "Man City",
+      "savedAt": 1798413221019,
+      "kickoff": 1798575300000,
+      "model": "Poisson + Elo · dengeli rakip gücü · 2026.11-club-balance",
+      "probabilities": [
+        0.25250618179713924,
+        0.23588200594695283,
+        0.5116118122559085
+      ],
+      "scores": [
+        "1–1",
+        "1–2",
+        "0–1"
+      ],
+      "rates": [
+        1.1578477367335591,
+        1.746544283278786
+      ],
+      "candidates": [
+        {
+          "probabilities": [
+            0.25250618179713924,
+            0.23588200594695283,
+            0.5116118122559085
+          ],
+          "scores": [
+            "1–1",
+            "1–2",
+            "0–1"
+          ]
+        },
+        {
+          "probabilities": [
+            0.2677882605461917,
+            0.2401110286080652,
+            0.49210071084574214
+          ],
+          "scores": [
+            "1–1",
+            "1–2",
+            "0–1"
+          ]
+        },
+        {
+          "probabilities": [
+            0.28356754953640717,
+            0.24398504735999826,
+            0.4724474031035941
+          ],
+          "scores": [
+            "1–1",
+            "0–1",
+            "1–2"
+          ]
+        },
+        {
+          "probabilities": [
+            0.30536303202893494,
+            0.2485569779720573,
+            0.44607998999900855
+          ],
+          "scores": [
+            "1–1",
+            "0–1",
+            "1–2"
+          ]
+        }
+      ],
+      "learningVersion": "2026.11-shots-v1",
+      "modelVersion": "2026.11-club-balance",
+      "engineVersion": "2026.11-phase-0",
+      "dataSha256": "fbf6bfaec400ecf942254bbc62af1267aa0f7ab36de136fa5a57cc61525194d2",
+      "simulationCount": 0,
+      "consistentScore": "1–2",
+      "actual": null,
+      "measurementVersion": "2026.11-phase-1",
+      "comparison": {
+        "release": {
+          "probabilities": [
+            0.25250618179713924,
+            0.23588200594695283,
+            0.5116118122559085
+          ],
+          "consistentScore": "1–2",
+          "scores": [
+            "1–1",
+            "1–2",
+            "0–1"
+          ]
+        },
+        "frequency": {
+          "probabilities": [
+            0.4251497005988024,
+            0.2934131736526946,
+            0.281437125748503
+          ],
+          "consistentScore": "2–0",
+          "scores": [
+            "1–1",
+            "2–0",
+            "2–1"
+          ]
+        },
+        "elo": {
+          "probabilities": [
+            0.3148452261407588,
+            0.289628279742658,
+            0.3955264941165833
+          ],
+          "consistentScore": "0–1",
+          "scores": [
+            "1–1",
+            "0–1",
+            "0–2"
+          ]
+        },
+        "poisson": {
+          "probabilities": [
+            0.23858584191338428,
+            0.2276663859002414,
+            0.5337477721863748
+          ],
+          "consistentScore": "1–2",
+          "scores": [
+            "1–1",
+            "1–2",
+            "0–1"
+          ]
+        },
+        "uncertainty": {
+          "probabilities": [
+            0.2561454597406905,
+            0.2344675422128845,
+            0.5093869980464248
+          ],
+          "consistentScore": "0–1",
+          "scores": [
+            "1–1",
+            "0–1",
+            "1–2"
           ]
         }
       }
